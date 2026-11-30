@@ -1,52 +1,52 @@
 ---
-## 2026-11-29
+## 2026-11-30
 
-### 1. The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?
-**Authors:** Maxime Lelièvre, Alasdair Mackintosh, Dominic Andrews, Tobias Murray, Moritz Boos, Oliver G. B. Garrod
-**Link:** https://arxiv.org/abs/2611.34823v1
-**Summary:** The paper addresses the challenge of assessing whether language models contain the necessary linguistic knowledge to support early-grade literacy in underrepresented languages, specifically focusing on Kiswahili and English. The authors developed the Linguistic Knowledge Benchmark—a systematic framework that gathers curriculum data to create a vetted set of questions across various linguistic domains and grade levels. Key findings reveal that while advanced models achieve high accuracy in English, their performance drops significantly in Kiswahili, particularly for smaller models that are more suited for low-resource environments.
+### 1. MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+**Authors:** Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang, Yennie Jun, Yuan Shangguan, Julie Liu, Idan Heimlich Shtacher, Michele Bevilacqua, Yang Song, Abhijit Rao, Sun Jae Lee, Eric Zhu, Chenmei Li, Palak Jain, Abhirut Gupta, Jifan Zhu, Shashi Narayan, Stephan Lee, Prateek Kolhar, Anirudha Rayasam, Xiaowei Li, Kurt Bollacker, Peter Mattson, Mor Geva, Max Bartolo, Sebastian Riedel
+**Link:** https://arxiv.org/abs/2611.37957v1
+**Summary:** The paper presents MultiVerse, a new benchmark designed to evaluate how well AI agents can handle complex tasks that involve using multiple services and tools, particularly when user requests are incomplete or require clarification. This benchmark simulates 35 real-world services and allows for multi-turn interactions, helping researchers assess models' abilities to follow instructions and seek necessary information. The key finding reveals that while no single harness consistently outperforms the others, the strongest model achieved a success rate of only 70%, highlighting significant challenges agents face in effectively communicating with users and fulfilling requests.
 
-### 2. LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?
-**Authors:** Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun
-**Link:** https://arxiv.org/abs/2611.34821v1
-**Summary:** The paper investigates the effectiveness of parameter revisiting in Looped Mixture-of-Experts (MoE) architectures, which claim to enhance performance by enabling deeper networks without increasing the number of parameters. By using matched non-revisit controls, the authors find that revisiting parameters does not offer substantial benefits and that performance improvements largely stem from factors like network shape and optimizer choices. They propose a new baseline, LoopTitan-Base, which achieves similar performance as advanced looped architectures without the need for parameter revisit or adjustments to residual scale, and they make their findings and models publicly available for further research.
+### 2. Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+**Authors:** Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas
+**Link:** https://arxiv.org/abs/2611.37955v1
+**Summary:** The paper addresses the challenge of task planning for robots in uncertain household environments, where factors like unknown object locations and unpredictable housemate behavior complicate decision-making. The authors propose BeliefAct, an LLM-based planning framework that uses flexible, belief-driven representations of unknowns and updates them based on new observations. Their key contribution is demonstrating that BeliefAct outperforms existing methods in terms of success rate, efficiency, and adaptability in dynamic tasks, as validated through a new benchmark called DUET-Bench.
 
-### 3. VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models
-**Authors:** Jiaming Luo, Jiacheng Ji, Haoan Jin, Xiaoning Sun, Qiuzhi Xiong, Yuxin Zhang, Hanhui Xu, Mengyue Wu
-**Link:** https://arxiv.org/abs/2611.34819v1
-**Summary:** The paper presents VulnSafe, a new assessment framework designed to measure how well large language models (LLMs) manage emotionally supportive interactions by recognizing and responding to vulnerability-related risks. It defines Vulnerability-Aware Response Competence (VARC) across five dimensions, using 41 scenarios and 2,050 prompts to evaluate both proactive and prohibitive behaviors. The study reveals that different LLMs exhibit distinct competence profiles, highlighting the complexity of relational safety beyond mere compliance with harmful content avoidance.
+### 3. Local Matters: Calibration Requirements in Online Conformal Forecasting
+**Authors:** Manush Sanchela, Pritam Anand
+**Link:** https://arxiv.org/abs/2611.37953v1
+**Summary:** The paper addresses the challenge of ensuring that probabilistic forecasting models provide accurate predictions in real-time decision-making, particularly under sudden changes in data distribution. The authors introduce a method called Locally Adaptive Conformal Inference (LACI), which improves local calibration by adjusting the model based on recent performance data. They demonstrate that LACI outperforms existing approaches, like Adaptive Conformal Inference, leading to better prediction accuracy and reduced operational costs in energy forecasting applications.
 
-### 4. Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss
-**Authors:** Thiago de Souza Lamenza, Bruno José Olivieri de Souza, Markus Endler
-**Link:** https://arxiv.org/abs/2611.34818v1
-**Summary:** The paper addresses the challenge of data collection from wireless sensors using unmanned aerial vehicles (UAVs), especially when team sizes and sensor availability can vary, and agents may fail during missions. The authors propose F-MADDPG, a flexible reinforcement learning approach that allows UAV teams to adapt to these changes efficiently. Key results indicate that F-MADDPG outperforms a standard baseline in mission speed and effectiveness, even in the presence of agent losses, while benefiting from strategic team-size training methods.
+### 4. Native Position Reindexing for Sparse Attention
+**Authors:** Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang
+**Link:** https://arxiv.org/abs/2611.37952v1
+**Summary:** The paper addresses the limitations of existing positional encodings in sparse attention mechanisms, which are designed for dense contexts and struggle to effectively represent long-range interactions. The authors propose a novel method called ReIndexing RoPE (RiRoPE), which reindexes positions based on the specific tokens selected by each query during training, allowing the model to adapt to these positions. Their approach significantly improves performance on long-context tasks, with RiRoPE showing notable gains over traditional sparse attention methods, particularly in long inputs.
 
-### 5. Transferring Architecture as an Optimization Prior
-**Authors:** Vighnesh Subramaniam, Boris Katz, Brian Cheung
-**Link:** https://arxiv.org/abs/2611.34816v1
-**Summary:** This paper addresses the issue of how a model's initial architecture influences its optimization outcomes during training. The authors propose a novel initialization method that aligns a target network's geometry with that of a randomly initialized guide network, without transferring learned features or using gradients. The key finding is that this cross-architecture alignment enhances the performance of both shallow and coarse-resolution networks by effectively imparting the advantages of deeper and finer-resolution architectures, demonstrating that a model's optimization capabilities can be altered independently of its actual structure.
+### 5. CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+**Authors:** Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen, Sicheng Xu, Xingyuming Liu, Qingwen Yang, Huizhi Liang, Lingyu Kong, Zili Lin, Huanshuo Dong, Zhiyan Zhang, Qixiu Li, ZhiYuan Feng, Yuchen Lin, Yizhong Zhang, Hao Chen, Lijun Sun, Chenren Xu, Ziqing GU, Xin Jin, Baining Guo, Jiaolong Yang
+**Link:** https://arxiv.org/abs/2611.37948v1
+**Summary:** The paper presents CogACT2, a simple vision-language-action model designed to enhance robotic manipulation with just 2.4 billion parameters. By effectively curating robot demonstrations and introducing a method called ImageAct to translate images into motion targets, the model achieves superior performance on various simulation benchmarks and real-world tasks. Importantly, the study highlights that even straightforward VLA architectures can deliver strong manipulation capabilities through careful supervision and pretraining.
 
-### 6. Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models
-**Authors:** Dezhi Luo, Fengyuan Yu, Haotian Zhang, Zehong Zhao, Ran Ji, Siyuan An, Huayi Qin, Qingying Gao, Zhongang Cai, Lei Yang, Ziqi Huang, Ruisi Wang, Maijunxian Wang, Hokin Deng
-**Link:** https://arxiv.org/abs/2611.34813v1
-**Summary:** This paper investigates whether coding agents can outperform video generation models in visual reasoning tasks, where the goal is to generate a video from a starting frame and a natural language prompt. The authors tested multiple coding agents against video models on a benchmark dataset and found that the coding agents significantly outperformed the video models, suggesting that program synthesis is a more effective method for visual reasoning tasks. Additionally, they differentiate between two types of programs written by the agents, offering insights into how reasoning unfolds in this context.
+### 6. Agnostic Online Learning with Reliable Abstention
+**Authors:** Omar Montasser
+**Link:** https://arxiv.org/abs/2611.37947v1
+**Summary:** The paper addresses the challenge of online learning in scenarios where some instances may be adversarial, allowing the learner to abstain from making predictions on these instances without penalty. The authors propose a novel algorithm that operates in an agnostic setting—accepting arbitrary labels—ensuring low rates of both misclassifications and abstentions even when facing both oblivious and adaptive adversaries. Key contributions include new learning guarantees for various function classes, including linear classifiers and certain neural networks, without requiring knowledge of the underlying data distribution.
 
-### 7. HOG-WAM: Improving Visual Robustness through Future Gradient Prediction
-**Authors:** Boxuan Dong, Yupeng Qian, Ying Wu, Heshuai Li, Junhao Tan, Zhenxiong Tan, Weijia Wu, Weihao Yu
-**Link:** https://arxiv.org/abs/2611.34811v1
-**Summary:** The paper addresses the challenge of visual corruption affecting policies in world-action models by introducing HOG-WAM, a method that uses future Histograms of Oriented Gradients (HOG) as additional supervision during training. By incorporating an auxiliary HOG diffusion transformer and preserving the original RGB-to-action architecture, HOG-WAM significantly improves the robustness of visual control under various corruptions. The results show heightened success rates across different tasks, indicating that future-gradient prediction enhances visual robustness more effectively than using RGB alone.
+### 7. PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+**Authors:** Stephen Chung, Wenyu Du
+**Link:** https://arxiv.org/abs/2611.37942v1
+**Summary:** PocketRL addresses the high costs and memory requirements associated with training large language models using reinforcement learning with verifiable rewards. The authors developed a memory-efficient training framework that employs advanced techniques, including efficient gradient projections and a novel weight representation, allowing a 7B model to be trained in under 8 hours for just $4.71 on a single RTX 5090. This approach significantly reduces memory usage by 84% and training costs compared to existing methods, making it easier to train large models with limited resources.
 
-### 8. Barron Smoothness for Layers in Deep Neural Networks
-**Authors:** G. Welper
-**Link:** https://arxiv.org/abs/2611.34805v1
-**Summary:** The paper addresses the challenge of bounding approximation errors in deep neural networks by optimizing their structure in two stages: first, determining the ideal infinite width configurations for each layer, and second, effectively discretizing these layers into finite-sized networks. The authors reveal that the discretization is characterized by a generalization of Barron norms for each layer, and they also analyze the optimization landscape, finding that local minima exhibit an equidistribution principle similar to those in adaptive spline and finite element methods. This work enhances our understanding of how to design more effective neural networks while managing approximation errors.
+### 8. COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+**Authors:** Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai, Weinan Zhang
+**Link:** https://arxiv.org/abs/2611.37941v1
+**Summary:** The paper introduces COMPASS, a method that combines reasoning and dexterous control for robotic manipulation tasks. By creating a compiled potential field that guides a standard visuomotor policy, COMPASS allows robots to effectively interpret vague instructions and perform precise actions simultaneously. The approach significantly increased the success rate of real-world bimanual manipulation tasks from 6.7% to 76.7%, demonstrating the effective synergy between reasoning and motor skills.
 
-### 9. Guidance as Variance Matching
-**Authors:** Ali Backour, Artem Lukoianov, Frank Permenter, Tommi Jaakkola, Justin Solomon, Vincent Sitzmann
-**Link:** https://arxiv.org/abs/2611.34801v1
-**Summary:** This paper addresses the issue of improving sample quality in diffusion models without enhancing the prediction accuracy of the model's posterior mean. The authors introduce a method called variance-matched guidance, which adjusts the guidance scale based on matching the variance of predictions to that of the data, eliminating the need for manual tuning. Their approach successfully predicts optimal guidance scales for various models and shows that it improves sample quality while also providing new insights into the mechanics of guidance in this context.
+### 9. What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?
+**Authors:** Nickolay Karlov, Alexey Kravatskiy
+**Link:** https://arxiv.org/abs/2611.37938v1
+**Summary:** The paper investigates whether time series data from aspects of neural networks, like loss or weight norms, can provide insights into their internal changes during training. The authors introduce a method to estimate the local intrinsic dimension of these time series using the MacKay-Ghahramani estimator, finding that certain patterns—like low intrinsic dimensions—correlate with specific network behaviors, such as periodic learning in a recurrent network. Key findings include that a higher intrinsic dimension of the gradient norm late in training is associated with better classifier performance, indicating this method can be useful for encoder selection in representation learning tasks.
 
-### 10. Split-RL: Local Conflict Resolution in Reinforcement Learning
-**Authors:** Benjamin Fuhrer, Chen Tessler, Gal Dalal
-**Link:** https://arxiv.org/abs/2611.34799v1
-**Summary:** The paper addresses the challenge of training reinforcement learning policies that deal with conflicting feedback in different situations, such as a robot needing to prioritize speed in open areas while being precise in tight spaces. The authors propose Split-RL, a Gradient Boosting Trees algorithm that uses guidance labels to separate these conflicting signals, allowing the learning process to better manage local conflicts. The key contribution is that Split-RL significantly outperforms existing methods in constrained and offline reinforcement learning scenarios, successfully balancing multiple objectives while achieving competitive performance.
+### 10. Bench the Weights: Can AI Agents Debug Neural Networks?
+**Authors:** Robin Faro, Antonio Lopardo, Andrea Miele, Aurelien Lucchi, Ilija Bogunovic
+**Link:** https://arxiv.org/abs/2611.37936v1
+**Summary:** The paper introduces "Bench the Weights," a benchmark designed to evaluate AI agents’ ability to debug neural networks by directly manipulating their weights. Using a set of pretrained networks with targeted bugs injected, the study demonstrates the performance of various AI agents, with GPT-6.2 Astra achieving an average recovery of 80% on performance loss across the problems. The results indicate that while agents can often locate issues, they sometimes reverse beneficial adjustments, suggesting that further improvements in debugging strategies are needed.
