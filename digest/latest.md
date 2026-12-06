@@ -1,52 +1,52 @@
 ---
-## 2026-12-05
+## 2026-12-06
 
-### 1. What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages
-**Authors:** Jaume Ivars Grimalt
-**Link:** https://arxiv.org/abs/2612.06303v1
-**Summary:** The paper investigates how trained residual networks function as integrators of ordinary differential equations (ODEs) by analyzing the feature dynamics in both weight-tied and untied states during inference. The authors introduce a method to incrementally refine the output of each residual block without retraining, revealing that a network stage behaves like a sequence of individual ODEs rather than a single smooth flow. Key findings include that refining the integration resolution has minimal impact on accuracy, while changes in the integration horizon significantly decrease performance, underscoring the importance of block-level feature propagation.
+### 1. PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers
+**Authors:** Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis, Sadhana Kumaravel, Danish Contractor
+**Link:** https://arxiv.org/abs/2612.06258v1
+**Summary:** The paper addresses the challenge of evaluating large language models (LLMs) on instruction-following tasks, where existing benchmarks use different criteria and scoring systems, making comparisons difficult. The authors introduce PLAIDEval, a new dataset consisting of 1,450 standardized items that cover a wide range of instruction types and include methodology for generating and evaluating these instructions. Key findings highlight that current top models struggle more with PLAIDEval's difficult splits compared to existing benchmarks, underscoring the need for more robust evaluation frameworks in this area.
 
-### 2. Self-Reinforcing Creativity in Diffusion Generative Models
-**Authors:** Maya Vishnevsky, Shelly Golan, Guy Ohayon, Daniel Cohen-Or, Or Patashnik
-**Link:** https://arxiv.org/abs/2612.06302v1
-**Summary:** The paper addresses the limited creative capacity of diffusion generative models, which often produce outputs that don't extend beyond their training data. The authors propose a fine-tuning method that encourages the model to generate novel images by rewarding it for perceptual distance from its original outputs while maintaining its overall quality. Their approach demonstrates that existing reinforcement-learning techniques can enhance the model's creativity by leveraging its own novelty signals, resulting in outputs that are significantly more diverse while preserving coherent structures.
+### 2. Rethinking Text Simplification Evaluation as Preference Learning
+**Authors:** Michele Papucci, Felice Dell'Orletta, Giulia Venturi
+**Link:** https://arxiv.org/abs/2612.06254v1
+**Summary:** This paper addresses the challenge of evaluating text simplification methods, which traditionally focus on predicting fixed quality scores. The authors propose a new evaluation metric called SIMPLE Score that uses preference learning to assess the quality of text simplification by predicting a score alongside its uncertainty. Their experiments demonstrate that SIMPLE Score better aligns with human evaluations and effectively generalizes across different contexts compared to existing metrics.
 
-### 3. DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator
-**Authors:** Jinbin Bai, Yuanzhi Zhu, Zheng Lu, Aosong Feng, Zijian Zhou, Jason Li, Ming-Hsuan Yang
-**Link:** https://arxiv.org/abs/2612.06298v1
-**Summary:** The paper addresses the challenge of generating high-quality videos quickly using discrete diffusion models, which typically require multiple refinement steps. The authors introduce DDMD-V, a one-step distillation framework that utilizes intermediate states and adversarial regularization to efficiently generate coherent videos in a single pass. Their model, distilled from a larger teacher model, achieves comparable video quality while significantly increasing generation speed to over 50 frames per second on a single GPU.
+### 3. GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations
+**Authors:** Ijay Narang, Jia Deng
+**Link:** https://arxiv.org/abs/2612.06251v1
+**Summary:** The paper addresses the inefficiency of visual policies that process entire camera frames for control tasks, which typically only require small relevant regions. The authors introduce GlimpseBC, a learning algorithm that trains a model to focus on specific areas of interest while controlling a task, using a method that constrains the model's view to cropped images during inference. Their results show that GlimpseBC can achieve competitive performance with lower computational costs compared to traditional full-frame policies on several benchmarks.
 
-### 4. RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
-**Authors:** Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang, Claudia D'Arpino, Christian Jacobsen, Yashraj Narang, Eli Shlizerman, Shalini De Mello, Koki Nagano
-**Link:** https://arxiv.org/abs/2612.06297v1
-**Summary:** The paper presents RoboLINE, a framework enabling robots to navigate safely and interact with people in dynamic environments by learning from human videos. It addresses challenges like simulating complex multi-person interactions and the differences between human and robot movements. The key result is that RoboLINE demonstrates superior performance in collision-free navigation and timely interaction with speakers while processing video data efficiently on a single GPU.
+### 4. Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs
+**Authors:** Mohit Singh Chauhan, Dylan Bouchard
+**Link:** https://arxiv.org/abs/2612.06243v1
+**Summary:** The paper addresses the issue that watermarking in large language models (LLMs) negatively impacts the effectiveness of uncertainty quantification (UQ) methods used to detect hallucinations in generated text. The authors evaluate the performance drop in UQ due to watermarking and introduce a new technique called "echoed-salt generation," which prompts the model with a random string before generating responses to mitigate these effects. This approach successfully restores the reliability of UQ scores, bringing them close to levels achieved without watermarking.
 
-### 5. Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
-**Authors:** Saman Motamed, Minghao Chen, Luc Van Gool, Iro Laina
-**Link:** https://arxiv.org/abs/2612.06293v1
-**Summary:** The paper investigates how video language models (VLMs) can effectively reason about object interactions in videos, focusing on the importance of surrounding visual information (referred to as "background tokens") along with object tokens. The authors develop a method called HaloTok, which prunes unnecessary visual tokens while retaining those around significant objects, resulting in models that maintain performance without needing the full set of tokens. Their findings show that this approach can achieve comparable performance to models using all tokens, while requiring fewer tokens and improving training efficiency.
+### 5. Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development
+**Authors:** Philipp Stark, Alexandros Sopasakis, Ola Hall, Markus Grillitsch
+**Link:** https://arxiv.org/abs/2612.06239v1
+**Summary:** The paper addresses how to identify regional opportunities for industrial development by analyzing various data sources that reflect local economic conditions. It introduces a multi-view representation-learning framework that integrates these heterogeneous data into a unified framework, which reveals connections among industries. The key finding is that a measure of "opportunity density" derived from this framework is strongly linked to increased probabilities of industry entry and startup formation, indicating its utility in understanding and fostering industrial growth in regions.
 
-### 6. SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
-**Authors:** Aditya Dutt, Rong Xue, Benjamin J Kolligs, Junjie Ye, Yuliang Guo
-**Link:** https://arxiv.org/abs/2612.06289v1
-**Summary:** The paper addresses the challenge of effectively training multi-task robotic models for contact-rich manipulation, which often leads to interference between tasks. The authors propose a framework called SuGA (Surgical Gradient Alignment) that optimizes task training by intelligently managing task probabilities and gradients during the learning process. The key contribution is that SuGA significantly improves the performance of these models—closing the gap with specialist models and enhancing success rates on physical robots—without adding extra parameters.
+### 6. CADRoom3D: One Image, Shared Geometry, Structured Rooms
+**Authors:** Can Gümeli, Weihang Li, Luca Collorone, Benjamin Busam
+**Link:** https://arxiv.org/abs/2612.06233v1
+**Summary:** The paper presents CADRoom3D, a system that extracts 3D room structures and CAD object information from a single image quickly and accurately. It utilizes a feed-forward geometry transformer along with shared geometric features to enhance object pose estimation and room alignment. Notably, CADRoom3D achieves significant improvements over existing models in terms of accuracy and efficiency, demonstrating state-of-the-art capabilities in retrieving and aligning CAD objects within scenes.
 
-### 7. FireAnt: Efficient on-device agentic phone control
-**Authors:** Amir Jalalirad, Tribhuvanesh Orekondy, Aleix Torres-Camps, Alex Batlle Casellas, Aleksandr Ermolov, Arnau Padres Masdemont, Motasem Alfarra, Dharmesh Tailor, Corrado Rainone, Davide Belli, Suparna S Nair, Christos Louizos, Jordi Ros-Giralt, Ork de Rooij, Arash Behboodi, Bence Major
-**Link:** https://arxiv.org/abs/2612.06285v1
-**Summary:** The paper presents FireAnt, an innovative framework for efficiently controlling smartphones using agents that focus on structured API interactions instead of resource-intensive GUI manipulation. By mocking target applications as lightweight servers and employing a Portable Action Layer to bridge the training and real environments, FireAnt achieves greater efficiency and success rates compared to traditional methods. The key contribution is demonstrating that this end-to-end design leads to superior performance in real-world use cases without retraining the policy.
+### 7. Path Grammars: Separating Surface Order from Structure in Incremental Syntax
+**Authors:** Aarne Talman, Stergios Chatzikyriakidis
+**Link:** https://arxiv.org/abs/2612.06231v1
+**Summary:** The paper addresses the challenge of modeling human sentence processing, which is incremental and sensitive to the order of rule applications, a feature often overlooked in traditional phrase-structure grammars. It introduces Path Grammars, a formalism that uses stack-controlled paths through phrase-structure trees, allowing for immediate expansions and maintaining surface order while producing syntactic structures. The key contribution is demonstrating that Path Grammars can represent context-free languages and, with additional enhancements, can capture mildly context-sensitive phenomena, such as cross-serial dependencies found in languages like Swiss German.
 
-### 8. A dynamical systems theory of reward-modulated learning in linear recurrent networks
-**Authors:** Dimitra Maoutsa
-**Link:** https://arxiv.org/abs/2612.06281v1
-**Summary:** The paper addresses how recurrent connections in neural networks impact learning when rewards are infrequent. By analyzing linear recurrent networks through a linearised REINFORCE algorithm, the authors show that the timing of responses between teacher and student networks influences learning effectiveness, either facilitating or hindering the ability to escape reward plateaus. Their findings reveal that the interaction between network structure and sparse rewards can significantly affect learning dynamics and efficiency.
+### 8. HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding
+**Authors:** Disha Maheshwari, Yong Liu, Yingyan Celine Lin
+**Link:** https://arxiv.org/abs/2612.06227v1
+**Summary:** The paper presents HEADSTART, a new framework that improves the efficiency of parallel token drafting by overlapping the drafting and verification processes in speculative decoding. By using a lightweight probing technique to predict verification outcomes and preparing potential continuations in a single pass, HEADSTART significantly speeds up the drafting process. The results show that it achieves up to 54% higher speedup compared to traditional sequential drafting methods when tested on various benchmark suites.
 
-### 9. Not Every Token Deserves Softmax
-**Authors:** Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu
-**Link:** https://arxiv.org/abs/2612.06276v1
-**Summary:** The paper addresses the challenge of efficiently managing memory in attention mechanisms, particularly for long-context sequences, by introducing Attention Routing Kernels (Ark). This architecture dynamically selects the appropriate attention kernel for each token, balancing between softmax and linear methods to optimize memory usage. The key result shows that Ark achieves competitive performance with existing Transformer models while dramatically reducing memory consumption, leading to significantly faster decoding speeds for long contexts.
+### 9. GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval
+**Authors:** Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani, S. Alireza Seyyed Mousavi, Hung Cao, Amir M. Rahmani, Terence D. Sanger
+**Link:** https://arxiv.org/abs/2612.06225v1
+**Summary:** The paper presents GLANCE, a new framework that aligns neural signals from the brain with spoken language to improve sentence retrieval during naturalistic movie viewing. By combining global and local matching techniques without needing precise word timing, GLANCE achieves a subject-averaged Recall@10 of over 15% in identifying correct sentences from neural data. This demonstrates the effectiveness of the global-local alignment approach for interpreting brain activity in relation to language.
 
-### 10. Language to Co-Design (L2D): Towards Self Evolving Robots
-**Authors:** Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang
-**Link:** https://arxiv.org/abs/2612.06259v1
-**Summary:** The paper presents Language to Co-Design (L2D), a framework aimed at simplifying robot design by allowing users to specify desired functionalities through language prompts rather than requiring expert knowledge in mechanics and control. L2D combines linguistic input with physics-based simulations to generate optimized designs and controllers for various types of robots, facilitating a process that directly leads to manufacturing. The key contribution is the demonstration of L2D across 15 tasks involving different robot types, including two implementations on real hardware, showcasing its effectiveness in rapid design modifications.
+### 10. Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning
+**Authors:** Andy Zeyi Liu, Haoran Sun, Yagiz Devre, Lukas Kuhn, Michael Li, Lucas Maes, Lucas Baker, Randall Balestriero, John Sous
+**Link:** https://arxiv.org/abs/2612.06223v1
+**Summary:** This paper investigates how to effectively scale the Joint-Embedding Predictive Architecture (JEPA), specifically its video variant LeVJEPA, for improved learning from large video datasets. By analyzing models with varying parameter sizes, the authors establish scaling laws that demonstrate how training strategies and data usage can enhance performance across different tasks such as image recognition and robotic manipulation. The key finding is that LeVJEPA is data efficient, particularly when using fresh data, and suggests that increasing model size is more beneficial than simply expanding the data volume.
