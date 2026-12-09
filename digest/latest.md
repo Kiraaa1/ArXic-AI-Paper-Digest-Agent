@@ -1,52 +1,52 @@
 ---
-## 2026-12-08
+## 2026-12-09
 
-### 1. EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
-**Authors:** Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara
-**Link:** https://arxiv.org/abs/2612.11716v1
-**Summary:** The paper introduces EVATalk, a method for generating 3D facial animations from speech that effectively addresses the challenge of one-to-many mappings in facial expressions. By using an Empirical Variational Autoencoder to sample motion latents based on audio input, EVATalk achieves a significant reduction in lip syncing errors while enhancing the diversity of facial expressions and head poses. The results demonstrate a 20% improvement in lip accuracy compared to existing methods, along with notably increased expression and head-pose variation, making it a promising approach for real-time applications.
+### 1. AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+**Authors:** Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu
+**Link:** https://arxiv.org/abs/2612.13684v1
+**Summary:** AmphionLive addresses the challenge of creating a responsive and interactive voice assistant capable of handling ongoing conversations while allowing user inputs, including speech and text corrections. The approach combines a real-time spoken interface with an asynchronous backend model, enabling seamless turn-taking while performing tasks like tool calls. Key contributions include the release of a unique multilingual dialogue dataset and a suite of models that outperform existing systems in latency and usability, all provided as open-source resources.
 
-### 2. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
-**Authors:** Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng, Zilong Dong, Xiaowei Zhou
-**Link:** https://arxiv.org/abs/2612.11717v1
-**Summary:** PointSplatV2 addresses the challenge of dynamically reconstructing 4D Gaussian representations for real-time applications by integrating multi-view and temporal data into a unified framework. It employs a query-based feed-forward method that leverages a latent field and cross-attention to consolidate features, allowing for stable rendering while avoiding inconsistencies and redundancies. The method demonstrates improved quality and compactness over existing feed-forward approaches, particularly in low-latency scenarios.
+### 2. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+**Authors:** Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
+**Link:** https://arxiv.org/abs/2612.13678v1
+**Summary:** Program2Video addresses the challenge of achieving precise control over video generation, which traditional text and image prompts fail to specify adequately. The authors propose a domain-specific language to create compact visual programs that define various aspects of video, such as motion and timing, allowing for easy editing and predictable outcomes. The resulting model shows significant improvements in geometric and temporal accuracy over previous methods, especially in the context of motion graphics, as confirmed by user studies.
 
-### 3. Action Decision Models for Computer Use
-**Authors:** Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He, Xunmei Liu, Arijit Ray, Shaoxuan Li, Linxin Song, Bryan A. Plummer, Kate Saenko, Zihan Wang, Jason Ren, Ranjay Krishna
-**Link:** https://arxiv.org/abs/2612.11711v1
-**Summary:** The paper addresses the challenge of effectively choosing actions during computer use tasks, which can lead to better performance outcomes. The authors introduce Action Decision Models (ADMs) that leverage a teacher-student framework where a teacher uses future action insights to guide a student's learning based solely on past interactions. Key results show that decisions made using ADMs improve task success rates by over 5% to 10% across various benchmarks and that a more compact model can achieve similar effectiveness with significantly fewer computational resources.
+### 3. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+**Authors:** Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu
+**Link:** https://arxiv.org/abs/2612.13675v1
+**Summary:** The paper addresses the challenge of optimizing reinforcement learning (RL) for agents built on foundation models by improving supervision from limited environment interactions. The proposed method, OSCP (Ordered State-Change Prediction), enhances model training by predicting meaningful state changes across successful trajectories, allowing the agent to learn from multiple future steps simultaneously. Key results show that OSCP significantly improves task success rates compared to existing methods, requiring fewer rollouts to achieve competitive performance.
 
-### 4. How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
-**Authors:** Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh, Chuan Li, Katerina Fragkiadaki, Deepak Pathak
-**Link:** https://arxiv.org/abs/2612.11710v1
-**Summary:** The paper addresses the challenge of effectively scaling visual generation at test time, where various strategies can impact accuracy, speed, and cost. The authors systematically evaluate different scaling methods—like sampling depth and breadth, iterative refinement, and hybrid policies—finding that the best approach depends on the complexity of the task. Their key contribution is demonstrating that hybrid strategies often yield the best trade-offs between accuracy and cost, outperforming existing models while also offering practical guidelines for implementation.
+### 4. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+**Authors:** Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+**Link:** https://arxiv.org/abs/2612.13673v1
+**Summary:** The paper addresses the challenge of effectively measuring how AI systems influence human decision-making during persuasion and negotiation scenarios. Researchers developed a theory-grounded rubric for evaluating AI behaviors, which was shown to significantly improve the prediction of decision outcomes compared to generic measures. The key finding is that this rubric not only enhances understanding of how AI behavior correlates with human decisions but also provides actionable feedback for developers on optimizing AI interactions.
 
-### 5. Data-Aware Inductive Miner (Extended Version)
-**Authors:** Margarida Ferreira, Inês Lynce, Ruben Martins, Alessandro Gianola
-**Link:** https://arxiv.org/abs/2612.11704v1
-**Summary:** The paper addresses the challenge of process discovery in dynamic systems by introducing the Data-Aware Inductive Miner (DAIM), which enhances existing algorithms to incorporate data dependencies into the modeling of process flows. DAIM utilizes data-aware process trees with execution and control-flow guards to improve the accuracy and relevance of discovered models from event logs. The results demonstrate that DAIM can outperform expert-built models in fitness and significantly reduce decision ambiguity in process execution.
+### 5. Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+**Authors:** Mina Mikhael
+**Link:** https://arxiv.org/abs/2612.13667v1
+**Summary:** The paper investigates whether language models encode correct answers to causal questions in their hidden states, even when they do not provide those answers in their outputs. By using linear probes trained on hidden states from two instruction-tuned models, the authors found that these models had high accuracy in predicting correct answers from their hidden states, despite poor performance in their actual responses. This demonstrates a disconnect between the models' internal representations and their external behavior, highlighting that useful information is often present in the hidden states that is not reflected in the output.
 
-### 6. Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
-**Authors:** Liang Yue, Lekai Chen, Alvaro Velasquez, Eric A. Vance, Ashutosh Trivedi
-**Link:** https://arxiv.org/abs/2612.11691v1
-**Summary:** This paper investigates how a student model learns from a teacher model, focusing on the transfer of mistakes. It examines three methods of learning from a teacher's errors and finds that distillation can introduce errors the student has never made, while selection reinforces existing mistakes by blocking potential corrections from other data. The key finding is that careful auditing of student labels can significantly reduce incorrect labels while improving performance on new tasks, highlighting the differential impact of imitation versus selection in model training.
+### 6. Why Does Deep Learning Generalize? Coherent Fitting
+**Authors:** Takuo Hamaguchi
+**Link:** https://arxiv.org/abs/2612.13660v1
+**Summary:** This paper addresses the question of why deep learning models can effectively generalize from structured data while still memorizing random labels. The authors introduce a concept called "coherent fitting," which describes how models transition from learning simple, shared features to more complex ones due to a mechanism they term Cancellation Tension. Their findings provide a practical understanding of deep learning generalization without relying on theoretical assumptions, with all key results verified in a formal machine-checked environment.
 
-### 7. Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
-**Authors:** Arjun Rao, Nishant Gopinath
-**Link:** https://arxiv.org/abs/2612.11688v1
-**Summary:** The paper addresses the issue of overestimating execution accuracy in retrieval-augmented text-to-SQL systems when public benchmarks are used, particularly in cases with opaque table names and incomplete retrievals. The authors introduce a new metric called grounded execution match (GEX), which more accurately reflects query performance by considering only the tables provided in the retrieval and accounting for identifier scrambling. The key finding is that GEX aligns closely with a revised benchmark, significantly improving the accuracy of execution match assessments compared to traditional methods, demonstrating a more reliable performance evaluation for these models.
+### 7. A standardized schema for automated meta-analysis of white-matter tracts literature
+**Authors:** Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli
+**Link:** https://arxiv.org/abs/2612.13658v1
+**Summary:** The paper addresses the challenge of automated information extraction from rapidly growing literature on white matter tracts, which is vital for understanding brain connectivity in various contexts. The authors developed a schema-driven framework that leverages a standardized vocabulary and large language models (LLMs) to improve the accuracy of extracting relevant data. Their approach showed a significant increase in extraction performance, with F1 scores improving by up to 18%, highlighting its potential for enhancing large-scale meta-analysis in white matter research.
 
-### 8. MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding
-**Authors:** Amir Aghdam, Shawn Bonk, Mahdi Alizadeh
-**Link:** https://arxiv.org/abs/2612.11687v1
-**Summary:** MedNav addresses the challenge of accurately coding surgical procedures from operative notes, ensuring compliance with shifting billing rules. By integrating a large language model with an executable knowledge graph based on coding guidelines, MedNav enables coders to navigate relevant information effectively and interact with surgeons for necessary clarifications. The system significantly enhances coding accuracy, achieving a micro-F1 score of 74.6 on real data, and can compile comprehensive billing information for a substantial portion of surgical notes.
+### 8. Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders
+**Authors:** Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti, Prashant Singh
+**Link:** https://arxiv.org/abs/2612.13657v1
+**Summary:** The paper addresses the inefficient separation of tasks in collider simulations, where signal detection, parameter estimation, and region optimization are typically handled independently. The authors propose a unified framework that conditions a single model on the signal region definition to perform all three tasks simultaneously, enabling the model to adapt to new regions with minimal retraining. Their approach demonstrates improved performance in both a theoretical benchmark and a practical application to dark matter searches at the Large Hadron Collider, suggesting a promising step towards integrated analysis in collider physics.
 
-### 9. BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack
-**Authors:** Md Nabi Newaz Khan, Yu Bi
-**Link:** https://arxiv.org/abs/2612.11681v1
-**Summary:** The paper introduces BadGNN, a novel framework for executing backdoor attacks on graph neural networks (GNNs) that improves upon previous methods by exclusively modifying node features rather than altering the graph structure. Utilizing a multi-class conditional trigger generator, BadGNN creates stealthy and adaptable backdoor triggers tailored to specific targets and their context within variable-sized graphs. The results show that BadGNN achieves superior attack effectiveness across multiple datasets and GNN models compared to existing approaches.
+### 9. When Early Offline Evaluation Rejects Better Conversion Models
+**Authors:** Zhe Dong
+**Link:** https://arxiv.org/abs/2612.13650v1
+**Summary:** The paper addresses the issue that early offline evaluations of conversion-rate models often favor those with lower average predicted scores due to delays in receiving conversion data. The authors propose using a more informed decision-making rule that only declares a winner when two correction methods agree beyond a certain margin. This approach significantly reduces misclassifications in model comparisons and demonstrates faster and more accurate evaluation decisions in real-world e-commerce scenarios, highlighting the need to adapt evaluation methods to account for delayed feedback.
 
-### 10. The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture
-**Authors:** Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth
-**Link:** https://arxiv.org/abs/2612.11677v1
-**Summary:** The paper explores whether it is possible to outperform individual AI models by combining multiple cheaper models in a manner analogous to the efficient market hypothesis in finance, proposing the AI Efficient Market Hypothesis (AIEMH). Through analysis of ensemble methods such as voting, routing, and selection, the authors find that competitive market dynamics lead to a concentration of errors across models, resulting in systemic failures where models share common weaknesses and limited specialization. The findings are supported by empirical data from language models, revealing small arbitrage gaps and confirming the predicted structural issues in model performance.
+### 10. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+**Authors:** Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, Hemang Jain, Ponnurangam Kumaraguru
+**Link:** https://arxiv.org/abs/2612.13645v1
+**Summary:** The paper addresses the challenge of making robot actions driven by Vision Language Action (VLA) models more interpretable and controllable at inference time, especially in light of limited robotics data. The authors introduce a Sparse Autoencoder (SAE) based steering method that modifies weight vectors to enhance specific actions without needing additional training data. Their approach not only speeds up execution times but also improves task success for certain actions, highlighting the potential of SAE-based steering for safer and more interpretable robot operations.
