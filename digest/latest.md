@@ -1,52 +1,52 @@
 ---
-## 2026-12-09
+## 2026-12-11
 
-### 1. AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
-**Authors:** Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu
-**Link:** https://arxiv.org/abs/2612.13684v1
-**Summary:** AmphionLive addresses the challenge of creating a responsive and interactive voice assistant capable of handling ongoing conversations while allowing user inputs, including speech and text corrections. The approach combines a real-time spoken interface with an asynchronous backend model, enabling seamless turn-taking while performing tasks like tool calls. Key contributions include the release of a unique multilingual dialogue dataset and a suite of models that outperform existing systems in latency and usability, all provided as open-source resources.
+### 1. Generative Clustering of Irregularly Sampled Time Series with Latent ODEs
+**Authors:** Chao Han, Stefanos Ioannou, Felix Breach, Zoe Kourtzi, Eleni Vasilaki
+**Link:** https://arxiv.org/abs/2612.16129v1
+**Summary:** The paper addresses the challenge of clustering irregularly sampled time series data, which often suffers from noise and variable lengths. The authors introduce a generative model called Latent Ordinary Differential Equation with Gaussian Mixture (L-ODE-GM) that combines continuous-time dynamics with a clustering framework. Their experiments show that L-ODE-GM significantly outperforms traditional methods in both clustering accuracy and data reconstruction, even with sparse sampling and noise, and also provides a reliable method for selecting the number of clusters in an unsupervised manner.
 
-### 2. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
-**Authors:** Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
-**Link:** https://arxiv.org/abs/2612.13678v1
-**Summary:** Program2Video addresses the challenge of achieving precise control over video generation, which traditional text and image prompts fail to specify adequately. The authors propose a domain-specific language to create compact visual programs that define various aspects of video, such as motion and timing, allowing for easy editing and predictable outcomes. The resulting model shows significant improvements in geometric and temporal accuracy over previous methods, especially in the context of motion graphics, as confirmed by user studies.
+### 2. Nearly Optimal Regret for Decentralized Online Riemannian Optimization
+**Authors:** Ruixu Hu, Hao Qiu, Wenying Xu
+**Link:** https://arxiv.org/abs/2612.16122v1
+**Summary:** The paper addresses the challenge of decentralized online optimization on Hadamard manifolds, focusing on improving regret bounds for learning problems with non-Euclidean structures. The authors introduce a new algorithm, Decentralized Manifold Implicit Online Gradient Descent (DMI-OGD), which achieves significantly better regret bounds that are independent of curvature for geodesically convex losses. Furthermore, they present an accelerated version, ADM-FTRL, which enhances network efficiency and matches known lower bounds for Euclidean scenarios, thus demonstrating that better performance can be achieved without relying on curvature or heavy dependence on network parameters.
 
-### 3. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
-**Authors:** Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu
-**Link:** https://arxiv.org/abs/2612.13675v1
-**Summary:** The paper addresses the challenge of optimizing reinforcement learning (RL) for agents built on foundation models by improving supervision from limited environment interactions. The proposed method, OSCP (Ordered State-Change Prediction), enhances model training by predicting meaningful state changes across successful trajectories, allowing the agent to learn from multiple future steps simultaneously. Key results show that OSCP significantly improves task success rates compared to existing methods, requiring fewer rollouts to achieve competitive performance.
+### 3. Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective
+**Authors:** Anran Xu, Lindsey J. Heagy, Kamran Karimi, Doug Schouten
+**Link:** https://arxiv.org/abs/2612.16121v1
+**Summary:** The paper addresses the challenge of improving geophysical inversion using neural network reparameterization methods, which enhance implicit regularization during optimization. By analyzing how learning rates and positional encoding affect the learning process, the authors show that higher learning rates can lead to flatter optimization minima and sharper recovered boundaries in models. Their findings highlight the significance of two-phase learning in effectively escaping sharp loss regions, thus improving the convergence and quality of geophysical models.
 
-### 4. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
-**Authors:** Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
-**Link:** https://arxiv.org/abs/2612.13673v1
-**Summary:** The paper addresses the challenge of effectively measuring how AI systems influence human decision-making during persuasion and negotiation scenarios. Researchers developed a theory-grounded rubric for evaluating AI behaviors, which was shown to significantly improve the prediction of decision outcomes compared to generic measures. The key finding is that this rubric not only enhances understanding of how AI behavior correlates with human decisions but also provides actionable feedback for developers on optimizing AI interactions.
+### 4. EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters
+**Authors:** Haoyang Yan, Zengyang Shao, Yuan Bai, Dong Li, Guanhua Chen, Eric HY Lau, Petter Holme, Zhen Wang, Yanqing Hu, Benjamin J. Cowling, Jay Pan, Shuyue Hu, Zhanwei Du
+**Link:** https://arxiv.org/abs/2612.16120v1
+**Summary:** The paper presents EpiParamAgent, an automated system that streamlines the labor-intensive process of conducting systematic reviews of epidemiological parameters, which are crucial for public health decision-making during outbreaks. By using a large language model, EpiParamAgent quickly processes and synthesizes data from research articles, producing estimates that closely match those from traditional reviews, significantly reducing the time and effort involved. The results demonstrate its potential to improve the efficiency and accuracy of evidence synthesis in epidemiology.
 
-### 5. Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
-**Authors:** Mina Mikhael
-**Link:** https://arxiv.org/abs/2612.13667v1
-**Summary:** The paper investigates whether language models encode correct answers to causal questions in their hidden states, even when they do not provide those answers in their outputs. By using linear probes trained on hidden states from two instruction-tuned models, the authors found that these models had high accuracy in predicting correct answers from their hidden states, despite poor performance in their actual responses. This demonstrates a disconnect between the models' internal representations and their external behavior, highlighting that useful information is often present in the hidden states that is not reflected in the output.
+### 5. BRAVER: Animating RGB References into Reusable RGBA Videos
+**Authors:** Mingwei Li, Shuning Chang, Yi Yang
+**Link:** https://arxiv.org/abs/2612.16112v1
+**Summary:** The paper presents BRAVER, a novel framework for generating reusable RGBA animations from RGB references without needing separate input mattes. It achieves this by integrating advanced techniques for alpha transparency and preserving foreground details, resulting in significant improvements in output quality compared to existing methods. Notably, BRAVER reduces edge defects and background leakage, demonstrating superior performance in text- and image-conditioned tasks.
 
-### 6. Why Does Deep Learning Generalize? Coherent Fitting
-**Authors:** Takuo Hamaguchi
-**Link:** https://arxiv.org/abs/2612.13660v1
-**Summary:** This paper addresses the question of why deep learning models can effectively generalize from structured data while still memorizing random labels. The authors introduce a concept called "coherent fitting," which describes how models transition from learning simple, shared features to more complex ones due to a mechanism they term Cancellation Tension. Their findings provide a practical understanding of deep learning generalization without relying on theoretical assumptions, with all key results verified in a formal machine-checked environment.
+### 6. Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution
+**Authors:** Meiling Li, Pietro Bongini, Kai Zeng, Zhenxing Qian, Xinpeng Zhang, Benedetta Tondi, Mauro Barni
+**Link:** https://arxiv.org/abs/2612.16110v1
+**Summary:** The paper addresses the challenge of identifying the source of synthetic images while accounting for hierarchical relationships among generators, particularly when unseen instances or families are involved. It introduces a new benchmark, HieraSIA-Bench, which allows for a nuanced evaluation of source attribution by distinguishing between known instances, unseen instances within known families, and unseen families within known paradigms. Key findings indicate that high accuracy in identifying known sources does not translate to reliable attribution of unseen sources, highlighting the limitations of existing metrics in assessing hierarchical attribution effectiveness.
 
-### 7. A standardized schema for automated meta-analysis of white-matter tracts literature
-**Authors:** Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli
-**Link:** https://arxiv.org/abs/2612.13658v1
-**Summary:** The paper addresses the challenge of automated information extraction from rapidly growing literature on white matter tracts, which is vital for understanding brain connectivity in various contexts. The authors developed a schema-driven framework that leverages a standardized vocabulary and large language models (LLMs) to improve the accuracy of extracting relevant data. Their approach showed a significant increase in extraction performance, with F1 scores improving by up to 18%, highlighting its potential for enhancing large-scale meta-analysis in white matter research.
+### 7. Language Denoising Objectives Extend the Value of Limited Data
+**Authors:** Justin Lovelace, Christian Belardi, Srivatsa Kundurthy, Shriya Sudhakar, Kilian Q. Weinberger
+**Link:** https://arxiv.org/abs/2612.16107v1
+**Summary:** This paper addresses the issue of overfitting in causal language modeling when training data is limited and often repeated. The authors propose adding denoising objectives, like span masking, to the pretraining process, which helps mitigate overfitting significantly. They demonstrate that this approach allows models to train for more epochs on the same data and achieve better performance, ultimately enhancing their usefulness even in data-scarce scenarios.
 
-### 8. Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders
-**Authors:** Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti, Prashant Singh
-**Link:** https://arxiv.org/abs/2612.13657v1
-**Summary:** The paper addresses the inefficient separation of tasks in collider simulations, where signal detection, parameter estimation, and region optimization are typically handled independently. The authors propose a unified framework that conditions a single model on the signal region definition to perform all three tasks simultaneously, enabling the model to adapt to new regions with minimal retraining. Their approach demonstrates improved performance in both a theoretical benchmark and a practical application to dark matter searches at the Large Hadron Collider, suggesting a promising step towards integrated analysis in collider physics.
+### 8. Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation
+**Authors:** Juhyung Ha, Yu Wang, Frangil M Ramirez, David J Crandall
+**Link:** https://arxiv.org/abs/2612.16102v1
+**Summary:** The paper addresses the inefficiencies in autoregressive image generation, where existing speculative decoding methods stop too early after rejecting a token. The authors propose Relaxed Resampling Speculative Decoding (RRSD), which allows verification to continue by selecting visually similar replacement tokens from the target distribution without requiring exact sampling. Their approach significantly speeds up the generation process, achieving over six times faster decoding while maintaining or improving image quality on benchmark datasets.
 
-### 9. When Early Offline Evaluation Rejects Better Conversion Models
-**Authors:** Zhe Dong
-**Link:** https://arxiv.org/abs/2612.13650v1
-**Summary:** The paper addresses the issue that early offline evaluations of conversion-rate models often favor those with lower average predicted scores due to delays in receiving conversion data. The authors propose using a more informed decision-making rule that only declares a winner when two correction methods agree beyond a certain margin. This approach significantly reduces misclassifications in model comparisons and demonstrates faster and more accurate evaluation decisions in real-world e-commerce scenarios, highlighting the need to adapt evaluation methods to account for delayed feedback.
+### 9. ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices
+**Authors:** Ungsik Kim, Wooseung Kang, Sangmin Choi, Suwon Lee
+**Link:** https://arxiv.org/abs/2612.16101v1
+**Summary:** The paper addresses the inefficiency of existing methods for explaining tree ensembles, which often require redundant recalculations for different interaction indices and orders. The authors introduce ReTRY, a new approach that compiles computations into a reusable state to streamline the explanation process. The key contribution is that ReTRY not only reduces the need for repeated calculations but also allows for rapid responses to subsequent queries, achieving very fast query times after an initial setup.
 
-### 10. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
-**Authors:** Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, Hemang Jain, Ponnurangam Kumaraguru
-**Link:** https://arxiv.org/abs/2612.13645v1
-**Summary:** The paper addresses the challenge of making robot actions driven by Vision Language Action (VLA) models more interpretable and controllable at inference time, especially in light of limited robotics data. The authors introduce a Sparse Autoencoder (SAE) based steering method that modifies weight vectors to enhance specific actions without needing additional training data. Their approach not only speeds up execution times but also improves task success for certain actions, highlighting the potential of SAE-based steering for safer and more interpretable robot operations.
+### 10. CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation
+**Authors:** Ke Chen, Kai Wang, Boning Xu, Yi Mao, Xin Zhu, Jie He, Zhangang Lin, Ching Law, Xiaosong Han
+**Link:** https://arxiv.org/abs/2612.16098v1
+**Summary:** The paper addresses the challenge of identifying advertisers whose behavior can be significantly influenced by budget-increase incentives, a less-studied area compared to consumer promotions. The authors introduce CUPA, a framework that leverages large language models (LLMs) to enhance uplift learning by predicting the likelihood of adoption and the effect of the incentive simultaneously. Key results show that CUPA outperforms traditional methods in prioritizing uplift and accurately estimating treatment effects, demonstrating its effectiveness with real-world advertiser data and a semi-synthetic benchmark.
