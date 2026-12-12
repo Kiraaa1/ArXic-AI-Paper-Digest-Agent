@@ -1,52 +1,52 @@
 ---
-## 2026-12-11
+## 2026-12-12
 
-### 1. Generative Clustering of Irregularly Sampled Time Series with Latent ODEs
-**Authors:** Chao Han, Stefanos Ioannou, Felix Breach, Zoe Kourtzi, Eleni Vasilaki
-**Link:** https://arxiv.org/abs/2612.16129v1
-**Summary:** The paper addresses the challenge of clustering irregularly sampled time series data, which often suffers from noise and variable lengths. The authors introduce a generative model called Latent Ordinary Differential Equation with Gaussian Mixture (L-ODE-GM) that combines continuous-time dynamics with a clustering framework. Their experiments show that L-ODE-GM significantly outperforms traditional methods in both clustering accuracy and data reconstruction, even with sparse sampling and noise, and also provides a reliable method for selecting the number of clusters in an unsupervised manner.
+### 1. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+**Authors:** Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan
+**Link:** https://arxiv.org/abs/2612.17347v1
+**Summary:** The paper introduces MI-MMSearch, a new benchmark designed to evaluate multimodal large language models (MLLMs) on their ability to perform complex reasoning using multiple images instead of relying on a single image or text. By testing a set of 339 questions that require integrating visual information from one to three images, the researchers found that current multimodal search agents struggle significantly as the number of images increases, highlighting deficiencies in their reasoning and coordination abilities. This indicates the necessity for improved integration of visual evidence in future multimodal AI systems.
 
-### 2. Nearly Optimal Regret for Decentralized Online Riemannian Optimization
-**Authors:** Ruixu Hu, Hao Qiu, Wenying Xu
-**Link:** https://arxiv.org/abs/2612.16122v1
-**Summary:** The paper addresses the challenge of decentralized online optimization on Hadamard manifolds, focusing on improving regret bounds for learning problems with non-Euclidean structures. The authors introduce a new algorithm, Decentralized Manifold Implicit Online Gradient Descent (DMI-OGD), which achieves significantly better regret bounds that are independent of curvature for geodesically convex losses. Furthermore, they present an accelerated version, ADM-FTRL, which enhances network efficiency and matches known lower bounds for Euclidean scenarios, thus demonstrating that better performance can be achieved without relying on curvature or heavy dependence on network parameters.
+### 2. SoPhy: Physically Plausible Video Generation via Self-Distillation
+**Authors:** Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati
+**Link:** https://arxiv.org/abs/2612.17344v1
+**Summary:** The paper addresses the challenge of generating videos with physically plausible motion and interactions using video diffusion models. The authors propose SoPhy, a method that leverages self-distillation by using a pretrained model to improve the student model's video generation through keyframe interpolation, effectively transferring physical plausibility insights. The results show that this approach significantly enhances the physical realism of the generated videos compared to traditional alignment methods.
 
-### 3. Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective
-**Authors:** Anran Xu, Lindsey J. Heagy, Kamran Karimi, Doug Schouten
-**Link:** https://arxiv.org/abs/2612.16121v1
-**Summary:** The paper addresses the challenge of improving geophysical inversion using neural network reparameterization methods, which enhance implicit regularization during optimization. By analyzing how learning rates and positional encoding affect the learning process, the authors show that higher learning rates can lead to flatter optimization minima and sharper recovered boundaries in models. Their findings highlight the significance of two-phase learning in effectively escaping sharp loss regions, thus improving the convergence and quality of geophysical models.
+### 3. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
+**Authors:** Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas, Franco Pellegrini, Debojyoti Das, Ishan Nadkarni, Mario Geiger, Mohammad Ghazi-Vakili, Roman Zubatyuk, Darcie Miller, M. Madan Babu, Emine Kucukbenli, Christoph Gorgulla
+**Link:** https://arxiv.org/abs/2612.17340v1
+**Summary:** The paper addresses the challenge of accurately predicting electron densities in molecular systems, which are essential for determining ground-state properties but traditionally require costly computational methods. To solve this, the authors introduce RhoVER, a machine learning framework that efficiently predicts electron densities directly from atomic coordinates. The key contribution is that RhoVER achieves high accuracy in predicting molecular properties and can handle large systems with billions of atoms, making electronic structure accessible for biological applications.
 
-### 4. EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters
-**Authors:** Haoyang Yan, Zengyang Shao, Yuan Bai, Dong Li, Guanhua Chen, Eric HY Lau, Petter Holme, Zhen Wang, Yanqing Hu, Benjamin J. Cowling, Jay Pan, Shuyue Hu, Zhanwei Du
-**Link:** https://arxiv.org/abs/2612.16120v1
-**Summary:** The paper presents EpiParamAgent, an automated system that streamlines the labor-intensive process of conducting systematic reviews of epidemiological parameters, which are crucial for public health decision-making during outbreaks. By using a large language model, EpiParamAgent quickly processes and synthesizes data from research articles, producing estimates that closely match those from traditional reviews, significantly reducing the time and effort involved. The results demonstrate its potential to improve the efficiency and accuracy of evidence synthesis in epidemiology.
+### 4. Agentic Video Motion Editing with Point Tracks
+**Authors:** Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu
+**Link:** https://arxiv.org/abs/2612.17336v1
+**Summary:** The paper addresses the challenge of editing video motion to change actions (like a player catching a pass) while keeping the overall scene intact, a task that existing video editing tools struggle to handle. The authors propose an agentic framework that uses point tracks to accurately guide video edits based on user prompts, ensuring that only specific actions are altered while preserving the rest of the video. Their approach demonstrates improved accuracy and scene preservation over current commercial video editing and generation models.
 
-### 5. BRAVER: Animating RGB References into Reusable RGBA Videos
-**Authors:** Mingwei Li, Shuning Chang, Yi Yang
-**Link:** https://arxiv.org/abs/2612.16112v1
-**Summary:** The paper presents BRAVER, a novel framework for generating reusable RGBA animations from RGB references without needing separate input mattes. It achieves this by integrating advanced techniques for alpha transparency and preserving foreground details, resulting in significant improvements in output quality compared to existing methods. Notably, BRAVER reduces edge defects and background leakage, demonstrating superior performance in text- and image-conditioned tasks.
+### 5. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+**Authors:** Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, Dinghuai Zhang, Pengcheng Yin, Yi Zhang, Yining Yang, Chao Zhou, Chen Liang, JX Lin, Joseph E. Gonzalez, Matei Zaharia, Tri Dao, Naila Murray, Luke Zettlemoyer, Tianhe Yu, Zhiqing Sun, Madian Khabsa, Siqi Zuo, Rui Hou
+**Link:** https://arxiv.org/abs/2612.17333v1
+**Summary:** The paper presents Mini-Frontier-Lab (MFL), a new benchmarking framework designed to assess the ability of AI agents to autonomously conduct AI research and develop language models from scratch. MFL features 29 complex tasks that simulate the entire research and development cycle, requiring agents to carry outputs from one task to the next, which makes it significantly more challenging than existing benchmarks. The results show that current AI models struggle with these tasks, achieving only a 3.4% success rate in meeting expert-defined performance standards, highlighting a substantial gap in capabilities for recursive self-improvement.
 
-### 6. Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution
-**Authors:** Meiling Li, Pietro Bongini, Kai Zeng, Zhenxing Qian, Xinpeng Zhang, Benedetta Tondi, Mauro Barni
-**Link:** https://arxiv.org/abs/2612.16110v1
-**Summary:** The paper addresses the challenge of identifying the source of synthetic images while accounting for hierarchical relationships among generators, particularly when unseen instances or families are involved. It introduces a new benchmark, HieraSIA-Bench, which allows for a nuanced evaluation of source attribution by distinguishing between known instances, unseen instances within known families, and unseen families within known paradigms. Key findings indicate that high accuracy in identifying known sources does not translate to reliable attribution of unseen sources, highlighting the limitations of existing metrics in assessing hierarchical attribution effectiveness.
+### 6. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+**Authors:** Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, Pattie Maes
+**Link:** https://arxiv.org/abs/2612.17326v1
+**Summary:** The paper addresses the challenge of understanding how various tools and technologies impact human cognition across different age groups, from students to older adults with cognitive decline. The authors developed a multidimensional framework, based on an analysis of over 160 studies, to map the cognitive effects of these tools in categories such as enhancement and reduction of cognitive abilities. Additionally, they introduced an interactive tool called KChart, designed to help users track and differentiate the cognitive impacts of multiple technologies.
 
-### 7. Language Denoising Objectives Extend the Value of Limited Data
-**Authors:** Justin Lovelace, Christian Belardi, Srivatsa Kundurthy, Shriya Sudhakar, Kilian Q. Weinberger
-**Link:** https://arxiv.org/abs/2612.16107v1
-**Summary:** This paper addresses the issue of overfitting in causal language modeling when training data is limited and often repeated. The authors propose adding denoising objectives, like span masking, to the pretraining process, which helps mitigate overfitting significantly. They demonstrate that this approach allows models to train for more epochs on the same data and achieve better performance, ultimately enhancing their usefulness even in data-scarce scenarios.
+### 7. PhysHow: Grounding Procedural Knowledge into Physical Experience
+**Authors:** Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu
+**Link:** https://arxiv.org/abs/2612.17324v1
+**Summary:** The paper introduces PhysHow, a framework that helps robots learn physical procedures described in written guides by grounding them in simulation environments, where they can experiment with physical interactions and safety constraints. This approach allows for the automatic creation of over 500 simulated environments, resulting in a significant improvement in robots' ability to perform diverse physical tasks, with success rates increasing from 25.0% to 37.5% through practice. Additionally, the experience gained in these simulations translates to better performance in real-world robot tasks, demonstrating the potential of PhysHow to enhance robots' learning from written instructions without human intervention.
 
-### 8. Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation
-**Authors:** Juhyung Ha, Yu Wang, Frangil M Ramirez, David J Crandall
-**Link:** https://arxiv.org/abs/2612.16102v1
-**Summary:** The paper addresses the inefficiencies in autoregressive image generation, where existing speculative decoding methods stop too early after rejecting a token. The authors propose Relaxed Resampling Speculative Decoding (RRSD), which allows verification to continue by selecting visually similar replacement tokens from the target distribution without requiring exact sampling. Their approach significantly speeds up the generation process, achieving over six times faster decoding while maintaining or improving image quality on benchmark datasets.
+### 8. Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
+**Authors:** Yulun Zhang, Ren-jian Wang, Zixiang Jiang, Haopu Shang, Shishen Lin, Chao Qian
+**Link:** https://arxiv.org/abs/2612.17322v1
+**Summary:** The paper addresses the challenge of optimizing warehouse layouts for multi-robot systems, focusing on balancing storage capacity and throughput. It extends existing single-objective layout optimization methods to multi-objective scenarios using Quality Diversity algorithms, resulting in a Pareto front that improves performance compared to standard optimization techniques. A key contribution is the introduction of a Mixed Integer Linear Programming Solver that ensures the layout is biconnected, enhancing robot coordination efficiency.
 
-### 9. ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices
-**Authors:** Ungsik Kim, Wooseung Kang, Sangmin Choi, Suwon Lee
-**Link:** https://arxiv.org/abs/2612.16101v1
-**Summary:** The paper addresses the inefficiency of existing methods for explaining tree ensembles, which often require redundant recalculations for different interaction indices and orders. The authors introduce ReTRY, a new approach that compiles computations into a reusable state to streamline the explanation process. The key contribution is that ReTRY not only reduces the need for repeated calculations but also allows for rapid responses to subsequent queries, achieving very fast query times after an initial setup.
+### 9. A reliable AI-powered Kaplan-Meier estimator
+**Authors:** Rebecca Farina, Allen Goodman, Nikita Makarov, Clara Fannjiang
+**Link:** https://arxiv.org/abs/2612.17321v1
+**Summary:** The paper addresses the challenge of inadequate patient enrollment in clinical trials, especially when measuring event times like adverse health outcomes. It introduces the AI-powered Kaplan-Meier estimator, which enhances the traditional Kaplan-Meier estimator by incorporating additional patient covariates and machine-learning predictions to improve statistical power and confidence intervals. The key contribution is demonstrating that this new estimator yields tighter confidence intervals and greater effective sample sizes, thereby allowing researchers to make more reliable conclusions from clinical trial data.
 
-### 10. CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation
-**Authors:** Ke Chen, Kai Wang, Boning Xu, Yi Mao, Xin Zhu, Jie He, Zhangang Lin, Ching Law, Xiaosong Han
-**Link:** https://arxiv.org/abs/2612.16098v1
-**Summary:** The paper addresses the challenge of identifying advertisers whose behavior can be significantly influenced by budget-increase incentives, a less-studied area compared to consumer promotions. The authors introduce CUPA, a framework that leverages large language models (LLMs) to enhance uplift learning by predicting the likelihood of adoption and the effect of the incentive simultaneously. Key results show that CUPA outperforms traditional methods in prioritizing uplift and accurately estimating treatment effects, demonstrating its effectiveness with real-world advertiser data and a semi-synthetic benchmark.
+### 10. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
+**Authors:** Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant
+**Link:** https://arxiv.org/abs/2612.17319v1
+**Summary:** The paper investigates the phenomenon of "thinking collapse" in on-policy self-distillation (OPSD), a technique where a model teaches itself using privileged context, such as the correct answers to tasks. It finds that while OPSD can improve reasoning efficiency, excessive shortening of reasoning leads to significant accuracy drops, particularly when the privileged context is model-generated. The authors link this issue to the automation of reasoning, suggesting that as models become overly reliant on practiced responses, their ability to adapt to challenging tasks diminishes, raising concerns about robustness and safety.
