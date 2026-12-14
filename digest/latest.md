@@ -1,52 +1,52 @@
 ---
-## 2026-12-13
+## 2026-12-14
 
-### 1. Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
-**Authors:** Axel Huebl, Chad E. Mitchell
-**Link:** https://arxiv.org/abs/2612.17314v1
-**Summary:** The paper addresses the challenge of memory limitations in beam dynamics simulations used for optimizing particle accelerators by introducing a tape-free adjoint method. This innovative approach allows the simulation to track and recover states in reverse without storing all intermediate data, significantly reducing memory usage while maintaining the accuracy of simulations. As a result, the method enables efficient gradient evaluations for many parameters, demonstrating a substantial memory reduction—allowing for complex simulations on large systems without the typical constraints.
+### 1. Combinatorial grammar without lexical conservation in the Voynich codex
+**Authors:** Per E. Kummervold
+**Link:** https://arxiv.org/abs/2612.17262v1
+**Summary:** The paper investigates the Voynich manuscript, an undeciphered text from the early 15th century that resembles natural language but defies translation. By analyzing a portion of the manuscript, the authors found that its writing system is structured into 11 functional sign classes and governed by specific visual rules, rather than encoding a coherent linguistic text. This suggests that the manuscript's complexity arises from deliberate visual formatting rather than linguistic meaning.
 
-### 2. Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning
-**Authors:** Soham Lahiri, Bikash Santra
-**Link:** https://arxiv.org/abs/2612.17312v1
-**Summary:** The paper addresses the challenge of domain-incremental learning, which involves adapting to new data domains without forgetting previous knowledge and without using past data for rehearsal. The authors propose a novel framework called ScePA that features spherical prototypes for domain routing and a specialized adaptation method for minimizing interference between different domains. Their experiments show that this approach significantly improves routing and classification performance, achieving higher accuracy than existing methods across multiple benchmarks.
+### 2. PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training
+**Authors:** Artavazd Maranjyan, Philip Zmushko, Dan Alistarh, Volkan Cevher
+**Link:** https://arxiv.org/abs/2612.17260v1
+**Summary:** The paper addresses the challenge of optimizing GPU resource utilization during language model pretraining, where synchronous training can limit the number of optimizer updates. The authors propose PipeTempo, an asynchronous training method that allows smaller batch sizes and more frequent updates by adjusting accumulation intervals based on pipeline stage delays, thereby minimizing stale gradients. The key result is that PipeTempo achieves lower validation loss compared to existing methods while maintaining high efficiency in concurrent batch processing.
 
-### 3. Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
-**Authors:** Augusto Camargo
-**Link:** https://arxiv.org/abs/2612.17306v1
-**Summary:** The paper addresses the challenge of ensuring that AI systems align with intended human values and objectives, emphasizing that technical control alone is insufficient for legitimacy and accountability in AI governance. It proposes a Dual Alignment Framework that analyzes both system behavior and the accountability of institutions setting AI objectives, drawing on insights from various fields to highlight the need for independent scrutiny and a clearer understanding of decision-making processes. The key contribution is an analytical tool for evaluating AI safety and governance, rather than a definitive solution.
+### 3. Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
+**Authors:** Tatiana Bielakova
+**Link:** https://arxiv.org/abs/2612.17256v1
+**Summary:** The paper addresses the challenge of evaluating large language models (LLMs) by balancing the number of tasks versus the number of responses generated for each task, which affects the reliability of the evaluation. The authors propose a method that adaptively selects the depth of response generation based on prior task performance, using a cost-aware approach to optimize evaluation. Key findings indicate that their adaptive policy yields rejection probabilities and budget costs that closely match traditional fixed methods, demonstrating its effectiveness.
 
-### 4. Random Splits Overstate Knowledge Tracing
-**Authors:** Haiwei Yu
-**Link:** https://arxiv.org/abs/2612.17303v1
-**Summary:** This paper identifies a significant flaw in current knowledge tracing benchmarks, where learners are randomly assigned to training and test sets, potentially inflating accuracy by allowing models to train on data from future interactions. The authors introduce the KT-Timeline protocol, which compares model performance using a fixed cut-off time for training and testing, revealing that standard practices can overstate model effectiveness by up to 11.9 points in accuracy. They recommend that future benchmarks include a global-timeline evaluation to provide a more accurate measure of model performance, and they have made their code publicly available for reproducibility.
+### 4. Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification
+**Authors:** Md. Ajwad Hossain
+**Link:** https://arxiv.org/abs/2612.17253v1
+**Summary:** The paper presents a system for detecting regret and identifying domains in multilingual contexts for the mReDDIT task at HASOC 2026, using language-specific models like XLM-RoBERTa for English and MuRIL for Tulu. The authors implemented a cost-sensitive learning method to handle class imbalance in the dataset and combined post titles with body texts for better context. Their approach achieved notable success, placing 3rd in English and 7th in Tulu tracks, with a Regret Macro F1 score of 0.8335 and 0.5591, respectively.
 
-### 5. ATLAS: Agentic ASR Tuning for Research Labor Scaling
-**Authors:** Masao Someki, Samuele Cornell, Kuang-Da Wang, Shinji Watanabe
-**Link:** https://arxiv.org/abs/2612.17287v1
-**Summary:** The paper introduces ATLAS, an automated workflow designed to reduce the significant manual effort required to adapt multilingual automatic speech recognition (ASR) systems for low-resource languages. By utilizing an agent-based approach to systematically execute experiments and gather knowledge, ATLAS demonstrates the ability to efficiently tune ASR models with reduced reliance on human intervention. The results show that ATLAS can achieve ASR performance comparable to expert human tuning while requiring much less research labor.
+### 5. Which SDE Does Bridge Matching Learn from Time Series?
+**Authors:** Onno Pfohl, Hanna Großmann, Tim Jahn
+**Link:** https://arxiv.org/abs/2612.17252v1
+**Summary:** The paper addresses the challenge of training neural stochastic differential equations (SDEs) on irregular time series without simulating dynamics, focusing on how the choice of a noise hyperparameter impacts the learned SDE's accuracy. The authors propose a maximum likelihood approach to learn this noise from observed data, ensuring consistency in the generated paths and improving the model's performance. Their experiments show that this method is competitive with existing generative models, even when using untuned noise levels.
 
-### 6. Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
-**Authors:** Qianqi Yan, Jinru Han, Kaizhi Zheng, Yuhang Gan, Xin Eric Wang
-**Link:** https://arxiv.org/abs/2612.17285v1
-**Summary:** The paper investigates whether image and video generators actually reason visually or rely on text when solving visual tasks, using a suite called PixelProbe that includes 1,800 problem instances from various benchmarks. The analysis reveals that most models struggle with reasoning visually and primarily succeed by rewriting tasks in text, resorting to drawing only when given explicit answers. Ultimately, it concludes that current generators predominantly think in words rather than pixels, often failing to translate textual reasoning into visual outputs.
+### 6. Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection
+**Authors:** Rahul Pemmaraju, Anshul Voleti, Aaron D Milstein
+**Link:** https://arxiv.org/abs/2612.17247v1
+**Summary:** This paper addresses the challenge of efficient and interpretable arrhythmia detection for continuous monitoring using deep learning. The authors propose a novel spiking neural network architecture, called the hierarchically-gated recurrent spiking neural network (HG-RSNN), which selectively controls information flow and highlights important ECG waveform features for interpretation. The key findings indicate that HG-RSNN enhances detection accuracy compared to traditional spiking networks while consuming significantly less energy and memory, making it suitable for on-device applications.
 
-### 7. Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
-**Authors:** Jessica Bader, Mateusz Pach, Serge Belongie, Bartosz Zieliński, Dawid Rymarczyk
-**Link:** https://arxiv.org/abs/2612.17284v1
-**Summary:** The paper addresses the problem of how video and world models understand the Arrow of Time (AoT) by revealing that they can exploit video compression artifacts to incorrectly determine if a video is playing forward or backward. To assess reliance on these artifacts, the authors developed two methods: COCOCHAOS, which measures sensitivity to codec information, and AoT Codec-Free, which evaluates performance without codec cues. The findings indicate that previous claims of semantic AoT understanding may be misleading, as they are often influenced by these video codec shortcuts.
+### 7. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+**Authors:** Yi-Chia Chen, Kha Vu Chan, Manh Nguyen, Geremie Yeo, Jacob Morrison, Anna Genevaux, Philip Vonderlind, Sam Bealing, Adam Vawda, Michal Stefanik, Pontus Stenetorp, Simon Frieder
+**Link:** https://arxiv.org/abs/2612.17241v1
+**Summary:** The paper presents FM-Pochi-32B, a fully open 32-billion-parameter language model designed to explore how mathematical reasoning emerges in AI. The authors achieved this by combining supervised fine-tuning, multi-agent distillation, and a proof-search procedure, allowing the model to score high on International Mathematical Olympiad problems, securing a verified Silver medal equivalent. This work sets a new standard for transparency and reproducibility in evaluating AI's mathematical capabilities, as it publicly shares all related materials and processes.
 
-### 8. DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection
-**Authors:** Qianqi Yan, Richard Y. Chen, Chi Zhang, Daniel Cociorva, Xin Eric Wang
-**Link:** https://arxiv.org/abs/2612.17277v1
-**Summary:** The paper introduces DocTwin, a unique dataset designed to improve the detection of generative document forgeries by providing paired examples of genuine and altered documents that only differ by specific edits. By training models on this dataset, the authors demonstrate significant improvements in detection performance, with a compact vision model achieving a higher area under the curve (AUC) score compared to existing zero-shot models and demonstrating better transferability to other datasets. This framework sets a new standard for evaluating and enhancing document forgery detection in the era of generative AI.
+### 8. Finite Characterizability of $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ Ontologies
+**Authors:** Maurice Funk, Simon Hosemann, Carsten Lutz
+**Link:** https://arxiv.org/abs/2612.17234v1
+**Summary:** The paper investigates how to finitely characterize ontologies expressed in the description logics $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ through positive and negative examples. The authors demonstrate that while concepts in $\mathcal{E\mkern-2mu LI}$ can always be finitely characterized using pointed examples, $\mathcal{E\mkern-2mu L}$ allows for this with non-pointed examples in certain cases. They also introduce the concept of left-atomic ontologies, showing that finite characterizations can be achieved under specific restrictions, and provide bounds on the size of the examples needed.
 
-### 9. Intervened partial replay for multi-turn agent trajectory repair
-**Authors:** Hanav Modasiya, R. Patrick Xian, Ahmed Alaa, Reza Abbasi-Asl
-**Link:** https://arxiv.org/abs/2612.17271v1
-**Summary:** This paper addresses the issue of AI agents failing in long multi-turn interactions and the difficulty of fixing these failures. The authors propose an offline replay method using agent-agent interactions to create targeted interventions that help repair the agent's trajectory without requiring self-initiated repairs. Their approach significantly improves the agents' performance in long-horizon tasks while minimizing computational costs, demonstrating that structured verbal controls can enhance multiagent interactions in AI systems.
+### 9. Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
+**Authors:** Akshat Pandey, Aryan Jain, Sarwari Mallela, Mohith Kotiya
+**Link:** https://arxiv.org/abs/2612.17231v1
+**Summary:** The paper addresses the inefficiencies and unpredictability of using large language model (LLM) reviewers in tool-calling agents by proposing a new architecture that employs a lightweight planning and verification system. This system utilizes a small planner to generate typed intermediate representations, coupled with a decision-only verifier that assesses the plans using fixed thresholds, significantly reducing the need for costly and error-prone reviews. Key results show that this approach achieves comparable performance to larger reviewer systems with substantial reductions in both resource usage and potential harm, thereby offering a more efficient solution for automating language model tasks.
 
-### 10. Learning Acoustic Scene Decomposition
-**Authors:** Yiduo Hao, Zitong Lan, Mingmin Zhao
-**Link:** https://arxiv.org/abs/2612.17263v1
-**Summary:** The paper addresses the challenge of separating audio recordings into individual sound sources and the influence of the environment, known as the room impulse response (RIR). The authors introduce ASCEND, a diffusion-based framework that jointly estimates these components by ensuring that the recreated audio matches the original, utilizing a transformer model for effective attention on the different sound sources. Their approach significantly outperforms existing methods on both simulated and real-world audio recordings, showing strong performance in RIR estimation and source extraction.
+### 10. Weight Space Misfolding
+**Authors:** Chris von Csefalvay, Pranav Doma, Achyuthan Unni Krishnan, Tamas Foldi
+**Link:** https://arxiv.org/abs/2612.17230v1
+**Summary:** The paper addresses the security risks associated with manipulating the weights of neural networks, a process that can lead to unintended and harmful behaviors, termed "weight space misfolding." By developing a threat model and examining case studies of weight space manipulation, the authors highlight the vulnerabilities created by this practice and propose potential defensive strategies. They conclude that while the manipulation of weights can target misalignment, it also presents significant risks due to the potential for disruptive changes and the challenges of ensuring functional reliability.
