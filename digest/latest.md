@@ -1,52 +1,52 @@
 ---
-## 2026-12-14
+## 2026-12-15
 
-### 1. Combinatorial grammar without lexical conservation in the Voynich codex
-**Authors:** Per E. Kummervold
-**Link:** https://arxiv.org/abs/2612.17262v1
-**Summary:** The paper investigates the Voynich manuscript, an undeciphered text from the early 15th century that resembles natural language but defies translation. By analyzing a portion of the manuscript, the authors found that its writing system is structured into 11 functional sign classes and governed by specific visual rules, rather than encoding a coherent linguistic text. This suggests that the manuscript's complexity arises from deliberate visual formatting rather than linguistic meaning.
+### 1. FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift
+**Authors:** Junhao Xu, Zhengwei Ni, Zhengguo Sheng, Victor C. M. Leung
+**Link:** https://arxiv.org/abs/2612.22223v1
+**Summary:** The paper addresses the challenge of personalized federated learning when client participation is intermittent and class proportions shift dynamically, affecting predictions. The authors propose FedPDS, a method that utilizes shared semantic prototypes and local class-frequency guidance to improve classification performance despite these changes. Their experimental results demonstrate that FedPDS effectively enhances personalized accuracy across various datasets and scenarios of class-proportion drift.
 
-### 2. PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training
-**Authors:** Artavazd Maranjyan, Philip Zmushko, Dan Alistarh, Volkan Cevher
-**Link:** https://arxiv.org/abs/2612.17260v1
-**Summary:** The paper addresses the challenge of optimizing GPU resource utilization during language model pretraining, where synchronous training can limit the number of optimizer updates. The authors propose PipeTempo, an asynchronous training method that allows smaller batch sizes and more frequent updates by adjusting accumulation intervals based on pipeline stage delays, thereby minimizing stale gradients. The key result is that PipeTempo achieves lower validation loss compared to existing methods while maintaining high efficiency in concurrent batch processing.
+### 2. Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents
+**Authors:** Yan Wang, Guo Chen, Yijun Lu, Yichen Xiong, Ziyue Wang, Yifu Xu, Linfeng Zhang, Siheng Chen
+**Link:** https://arxiv.org/abs/2612.22220v1
+**Summary:** The paper addresses the challenge of managing information and skills efficiently in long-horizon tasks, where important observations may be overlooked after they are no longer in context. The authors introduce the Endless-Context-Manager, which uses a long-lived subagent to handle memory and flag reasoning errors while summarizing important findings. The combination of this Context Manager and a Skill Router leads to significant performance improvements, achieving mean relative gains of over 11% in various complex benchmarks compared to standard approaches.
 
-### 3. Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
-**Authors:** Tatiana Bielakova
-**Link:** https://arxiv.org/abs/2612.17256v1
-**Summary:** The paper addresses the challenge of evaluating large language models (LLMs) by balancing the number of tasks versus the number of responses generated for each task, which affects the reliability of the evaluation. The authors propose a method that adaptively selects the depth of response generation based on prior task performance, using a cost-aware approach to optimize evaluation. Key findings indicate that their adaptive policy yields rejection probabilities and budget costs that closely match traditional fixed methods, demonstrating its effectiveness.
+### 3. When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials
+**Authors:** Yunlong Wang, David Ka-Wai Yung, Jay Nanavati, Xinyan Li, Raja Shankar, Arpit Rajauria, Habib Latifizadeh, Qiuling Yang
+**Link:** https://arxiv.org/abs/2612.22219v1
+**Summary:** This paper addresses the challenge of estimating treatment effects in oncology trials when few control patients are available. The authors developed a patient world model that simulates patient outcomes and combines it with a few actual controls to improve accuracy. The key findings indicate that their approach provides more reliable estimates of treatment effects than traditional methods, achieving better hazard ratios and narrower confidence intervals, even without fine-tuning a large clinical language model for the task.
 
-### 4. Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification
-**Authors:** Md. Ajwad Hossain
-**Link:** https://arxiv.org/abs/2612.17253v1
-**Summary:** The paper presents a system for detecting regret and identifying domains in multilingual contexts for the mReDDIT task at HASOC 2026, using language-specific models like XLM-RoBERTa for English and MuRIL for Tulu. The authors implemented a cost-sensitive learning method to handle class imbalance in the dataset and combined post titles with body texts for better context. Their approach achieved notable success, placing 3rd in English and 7th in Tulu tracks, with a Regret Macro F1 score of 0.8335 and 0.5591, respectively.
+### 4. The Round Complexity of Exact Sampling with Interval Weights
+**Authors:** Jinyuan Zhang
+**Link:** https://arxiv.org/abs/2612.22215v1
+**Summary:** The paper addresses the problem of efficiently sampling from a distribution defined by interval weights, where each weight must be sampled independently while minimizing the costs associated with querying distinct items. The authors developed an algorithm that optimally balances round complexity and caching strategies in a setting with limited sampling rounds, revealing that a shift in sampling schedules significantly enhances performance. Their findings indicate that using a randomly shifted schedule can achieve the best possible efficiency, particularly when compared to fixed sampling strategies, demonstrating considerable cost savings in practice.
 
-### 5. Which SDE Does Bridge Matching Learn from Time Series?
-**Authors:** Onno Pfohl, Hanna Großmann, Tim Jahn
-**Link:** https://arxiv.org/abs/2612.17252v1
-**Summary:** The paper addresses the challenge of training neural stochastic differential equations (SDEs) on irregular time series without simulating dynamics, focusing on how the choice of a noise hyperparameter impacts the learned SDE's accuracy. The authors propose a maximum likelihood approach to learn this noise from observed data, ensuring consistency in the generated paths and improving the model's performance. Their experiments show that this method is competitive with existing generative models, even when using untuned noise levels.
+### 5. Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks
+**Authors:** Mohammed El-Amine Azz, Emilio Porcu, Antonello Maruotti, Marcos López de Prado
+**Link:** https://arxiv.org/abs/2612.22212v1
+**Summary:** The paper addresses the issue of accurately representing uncertainty in finite stochastic neural networks using Gaussian moment closure (GMC). The authors develop finite-network Wasserstein error bounds that improve the reliability of GMC by accounting for within-layer correlations and using a novel projection method to analyze errors. Key findings indicate that GMC significantly outperforms traditional methods in both computational efficiency and accuracy across various classification tasks, demonstrating its utility for better uncertainty propagation in neural networks.
 
-### 6. Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection
-**Authors:** Rahul Pemmaraju, Anshul Voleti, Aaron D Milstein
-**Link:** https://arxiv.org/abs/2612.17247v1
-**Summary:** This paper addresses the challenge of efficient and interpretable arrhythmia detection for continuous monitoring using deep learning. The authors propose a novel spiking neural network architecture, called the hierarchically-gated recurrent spiking neural network (HG-RSNN), which selectively controls information flow and highlights important ECG waveform features for interpretation. The key findings indicate that HG-RSNN enhances detection accuracy compared to traditional spiking networks while consuming significantly less energy and memory, making it suitable for on-device applications.
+### 6. STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams
+**Authors:** Yixin Sun, Bichen Wang, Yufei Hou, Weixiang Zhao, Yu Zhang, Yanyan Zhao
+**Link:** https://arxiv.org/abs/2612.22203v1
+**Summary:** The paper addresses the challenge of early detection of depression in users posting on social media by analyzing their videos over time. It introduces STREAM, a novel framework that combines advanced techniques such as cross-attention and reinforcement learning to create a dynamic decision-making process for issuing alerts about users' mental health. The key contribution is that STREAM significantly outperforms existing methods in achieving a better balance between detection accuracy and the timeliness of alerts, while also highlighting important early behavioral indicators of depression.
 
-### 7. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
-**Authors:** Yi-Chia Chen, Kha Vu Chan, Manh Nguyen, Geremie Yeo, Jacob Morrison, Anna Genevaux, Philip Vonderlind, Sam Bealing, Adam Vawda, Michal Stefanik, Pontus Stenetorp, Simon Frieder
-**Link:** https://arxiv.org/abs/2612.17241v1
-**Summary:** The paper presents FM-Pochi-32B, a fully open 32-billion-parameter language model designed to explore how mathematical reasoning emerges in AI. The authors achieved this by combining supervised fine-tuning, multi-agent distillation, and a proof-search procedure, allowing the model to score high on International Mathematical Olympiad problems, securing a verified Silver medal equivalent. This work sets a new standard for transparency and reproducibility in evaluating AI's mathematical capabilities, as it publicly shares all related materials and processes.
+### 7. Kirchhoff-inspired Graph Neural Network for Building Energy Modeling
+**Authors:** Leandro Von Krannichfeldt, Vinay Sharma, Ján Drgoňa, Kristina Orehounig, Olga Fink
+**Link:** https://arxiv.org/abs/2612.22185v1
+**Summary:** The paper addresses the challenge of accurately predicting indoor temperatures in multi-zone buildings to enhance energy efficiency by capturing complex thermal interactions. The authors introduce the Kirchhoff-inspired Graph Neural Network (KGNN), which models building components as a graph while learning heat exchange behaviors from data, thus maintaining essential structural relationships. Key results indicate that KGNN achieves accurate temperature predictions without compromising physical realism, suggesting that maintaining the building's topology and interaction types can significantly improve modeling while avoiding overly restrictive assumptions.
 
-### 8. Finite Characterizability of $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ Ontologies
-**Authors:** Maurice Funk, Simon Hosemann, Carsten Lutz
-**Link:** https://arxiv.org/abs/2612.17234v1
-**Summary:** The paper investigates how to finitely characterize ontologies expressed in the description logics $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ through positive and negative examples. The authors demonstrate that while concepts in $\mathcal{E\mkern-2mu LI}$ can always be finitely characterized using pointed examples, $\mathcal{E\mkern-2mu L}$ allows for this with non-pointed examples in certain cases. They also introduce the concept of left-atomic ontologies, showing that finite characterizations can be achieved under specific restrictions, and provide bounds on the size of the examples needed.
+### 8. Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid
+**Authors:** Vanessa Frohn, Florian Hölken, André Pomp
+**Link:** https://arxiv.org/abs/2612.22184v1
+**Summary:** The paper addresses the challenge of maintaining data sovereignty in federated chatbot architectures that often rely on centralized data storage, which can conflict with organizational governance requirements. It introduces a decentralized chatbot infrastructure based on Solid, where each organizational unit retains control over its data through Solid Pods, while allowing the chatbot to retrieve resources based on user permissions. The prototype demonstrates that this approach effectively preserves data sovereignty and aligns with organizational access rights without requiring centralized data management.
 
-### 9. Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
-**Authors:** Akshat Pandey, Aryan Jain, Sarwari Mallela, Mohith Kotiya
-**Link:** https://arxiv.org/abs/2612.17231v1
-**Summary:** The paper addresses the inefficiencies and unpredictability of using large language model (LLM) reviewers in tool-calling agents by proposing a new architecture that employs a lightweight planning and verification system. This system utilizes a small planner to generate typed intermediate representations, coupled with a decision-only verifier that assesses the plans using fixed thresholds, significantly reducing the need for costly and error-prone reviews. Key results show that this approach achieves comparable performance to larger reviewer systems with substantial reductions in both resource usage and potential harm, thereby offering a more efficient solution for automating language model tasks.
+### 9. Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication
+**Authors:** Qiuheng Zhou, Sergiy Melnyk, Donglin Wang, Hans D. Schotten
+**Link:** https://arxiv.org/abs/2612.22179v1
+**Summary:** The paper addresses the challenge of accurately predicting rapidly changing communication channels in mobile networks, which is essential for improving performance, especially in UAV communications. It evaluates a channel prediction model based on Transformers against traditional methods like GRUs and Kalman filters. The results demonstrate that the Transformer model outperforms these conventional approaches, particularly in long-term predictions, thanks to its effective handling of sequential data and reduced error accumulation.
 
-### 10. Weight Space Misfolding
-**Authors:** Chris von Csefalvay, Pranav Doma, Achyuthan Unni Krishnan, Tamas Foldi
-**Link:** https://arxiv.org/abs/2612.17230v1
-**Summary:** The paper addresses the security risks associated with manipulating the weights of neural networks, a process that can lead to unintended and harmful behaviors, termed "weight space misfolding." By developing a threat model and examining case studies of weight space manipulation, the authors highlight the vulnerabilities created by this practice and propose potential defensive strategies. They conclude that while the manipulation of weights can target misalignment, it also presents significant risks due to the potential for disruptive changes and the challenges of ensuring functional reliability.
+### 10. Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls
+**Authors:** Xinhua Xiao
+**Link:** https://arxiv.org/abs/2612.22175v1
+**Summary:** The paper addresses the challenge of ensuring the execution integrity of AI coding agents by measuring how effectively security controls, called "guards," can mitigate unauthorized tool calls after changes are made. The authors developed the Agent Enforcement Integrity Framework (AEIF) and an observer tool called aeif_tracer to evaluate guard functionality across multiple ecosystems. Key results include the discovery of hook-time injection vulnerabilities in numerous scripts and an improvement in security outcomes when using unmodified guards, significantly reducing unauthorized tool interactions in live testing scenarios.
