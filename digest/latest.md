@@ -1,52 +1,52 @@
 ---
-## 2026-12-15
+## 2026-12-16
 
-### 1. FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift
-**Authors:** Junhao Xu, Zhengwei Ni, Zhengguo Sheng, Victor C. M. Leung
-**Link:** https://arxiv.org/abs/2612.22223v1
-**Summary:** The paper addresses the challenge of personalized federated learning when client participation is intermittent and class proportions shift dynamically, affecting predictions. The authors propose FedPDS, a method that utilizes shared semantic prototypes and local class-frequency guidance to improve classification performance despite these changes. Their experimental results demonstrate that FedPDS effectively enhances personalized accuracy across various datasets and scenarios of class-proportion drift.
+### 1. TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage
+**Authors:** Haoyang Zeng, Qichen Li, Kimia Ramezan, Shenghan Wen, Nona Rajabi, Robert J. Thomas, M. Brandon Westover, Samaneh Nasiri
+**Link:** https://arxiv.org/abs/2612.24876v1
+**Summary:** The paper presents the Tri-level Neural Transformer (TNT), a novel model designed for automated sleep staging and arousal detection from polysomnography (PSG) data, which traditionally suffers from limitations such as fixed sensor setups and low temporal resolution. TNT utilizes a channel-agnostic, multimodal approach that processes raw EEG, EOG, and EMG signals to provide high-resolution sleep analysis every second. The model achieved impressive performance, outperforming existing methods and maintaining accuracy even with reduced sensor configurations, thus offering a flexible solution for scalable sleep assessments.
 
-### 2. Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents
-**Authors:** Yan Wang, Guo Chen, Yijun Lu, Yichen Xiong, Ziyue Wang, Yifu Xu, Linfeng Zhang, Siheng Chen
-**Link:** https://arxiv.org/abs/2612.22220v1
-**Summary:** The paper addresses the challenge of managing information and skills efficiently in long-horizon tasks, where important observations may be overlooked after they are no longer in context. The authors introduce the Endless-Context-Manager, which uses a long-lived subagent to handle memory and flag reasoning errors while summarizing important findings. The combination of this Context Manager and a Skill Router leads to significant performance improvements, achieving mean relative gains of over 11% in various complex benchmarks compared to standard approaches.
+### 2. Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
+**Authors:** Carmen Wang, Xin Gao
+**Link:** https://arxiv.org/abs/2612.24874v1
+**Summary:** The paper addresses the challenge of rotational ambiguity in Joint-Embedding Predictive Architectures (JEPAs), which can entangle physical factors due to isotropic regularizers. The authors introduce an anisotropic predictor (AP-JEPA) that separates the latent space correctly without increasing complexity, and they propose a method called PairSIGReg to improve factor recovery across different timescales. The results show a significant improvement in mean correlation coefficient and predictive accuracy across various benchmarks, demonstrating the effectiveness of their approach.
 
-### 3. When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials
-**Authors:** Yunlong Wang, David Ka-Wai Yung, Jay Nanavati, Xinyan Li, Raja Shankar, Arpit Rajauria, Habib Latifizadeh, Qiuling Yang
-**Link:** https://arxiv.org/abs/2612.22219v1
-**Summary:** This paper addresses the challenge of estimating treatment effects in oncology trials when few control patients are available. The authors developed a patient world model that simulates patient outcomes and combines it with a few actual controls to improve accuracy. The key findings indicate that their approach provides more reliable estimates of treatment effects than traditional methods, achieving better hazard ratios and narrower confidence intervals, even without fine-tuning a large clinical language model for the task.
+### 3. Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science
+**Authors:** Chen Jin, Kexin Xu, Hossein A. Rahmani, Mozhgan Saeidi, Colleen McGregor, Chloe Hyun-Jung Lee, David Fawkner-Corbett, Chaeeun Lee, Meng Zhou, Liqun Zhao, Jamie Albert Park, Yishu Malhotra, Amrutha Saseendran, Emine Yilmaz, Dino Oglic, Tom Diethe, Chris Rands, Sergio Arredondo, Greet De Baets, Daniel Muthas, Daniel J. B. Marks, Daniel C. Alexander, Mihaela van der Schaar, Agne Antanaviciute, Ryutaro Tanno, Philip Teare
+**Link:** https://arxiv.org/abs/2612.24873v1
+**Summary:** This paper addresses the challenge of AI agents in biomedical research, which typically lack the ability to build on prior knowledge and often start from scratch with each investigation. The authors introduce DiME (Distilled Memory Evolution) agents, which use an external memory system that evolves with experience, allowing them to improve without needing to retrain the model or rely on correct-answer labels. The results show that DiME agents significantly outperform existing benchmarks in bioinformatics tasks and offer valuable interpretations of biomedical data, demonstrating their potential for accumulating methodological insights over time.
 
-### 4. The Round Complexity of Exact Sampling with Interval Weights
-**Authors:** Jinyuan Zhang
-**Link:** https://arxiv.org/abs/2612.22215v1
-**Summary:** The paper addresses the problem of efficiently sampling from a distribution defined by interval weights, where each weight must be sampled independently while minimizing the costs associated with querying distinct items. The authors developed an algorithm that optimally balances round complexity and caching strategies in a setting with limited sampling rounds, revealing that a shift in sampling schedules significantly enhances performance. Their findings indicate that using a randomly shifted schedule can achieve the best possible efficiency, particularly when compared to fixed sampling strategies, demonstrating considerable cost savings in practice.
+### 4. Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair
+**Authors:** Saman Sarker Joy, Cleo Sarker
+**Link:** https://arxiv.org/abs/2612.24854v1
+**Summary:** This study investigates how the tone of prompts affects the performance of code generation and repair tasks in multiple languages. The researchers tested various prompt styles on a set of Python problems and found that, after multiple attempts, ruder prompts often outperformed polite ones. Notably, in some instances, the rudest prompt led to better results than the politest, particularly in Hindi and Urdu contexts.
 
-### 5. Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks
-**Authors:** Mohammed El-Amine Azz, Emilio Porcu, Antonello Maruotti, Marcos López de Prado
-**Link:** https://arxiv.org/abs/2612.22212v1
-**Summary:** The paper addresses the issue of accurately representing uncertainty in finite stochastic neural networks using Gaussian moment closure (GMC). The authors develop finite-network Wasserstein error bounds that improve the reliability of GMC by accounting for within-layer correlations and using a novel projection method to analyze errors. Key findings indicate that GMC significantly outperforms traditional methods in both computational efficiency and accuracy across various classification tasks, demonstrating its utility for better uncertainty propagation in neural networks.
+### 5. FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients
+**Authors:** Ivana Ragusa, Pasquale Vitale, Lorenzo Rettori, Laura Fiorini, Antonio Ferritto, Stefania D'Agostini, Manuele Bonaccorsi, Erika Rovini, Filippo Cavallo
+**Link:** https://arxiv.org/abs/2612.24852v1
+**Summary:** The paper addresses the challenge of continuous remote healthcare monitoring for patients with neurodegenerative diseases, which is increasingly necessary due to the aging population. It proposes a flexible FIWARE-based platform that combines wearable sensors, robotics, and advanced communication techniques to facilitate real-time patient monitoring while ensuring data security. The key finding indicates that while the system effectively supports low-latency monitoring under normal conditions, it faces reduced performance under heavy workloads, highlighting areas for future improvement.
 
-### 6. STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams
-**Authors:** Yixin Sun, Bichen Wang, Yufei Hou, Weixiang Zhao, Yu Zhang, Yanyan Zhao
-**Link:** https://arxiv.org/abs/2612.22203v1
-**Summary:** The paper addresses the challenge of early detection of depression in users posting on social media by analyzing their videos over time. It introduces STREAM, a novel framework that combines advanced techniques such as cross-attention and reinforcement learning to create a dynamic decision-making process for issuing alerts about users' mental health. The key contribution is that STREAM significantly outperforms existing methods in achieving a better balance between detection accuracy and the timeliness of alerts, while also highlighting important early behavioral indicators of depression.
+### 6. Samanvaya: A Common Grammatical Tagset for Indian Languages
+**Authors:** Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar, Karthika N J, Pramit Bhattacharyya, Ganesh Ramakrishnan, Shubhangi Agarwal, Ramamurthy S, Chethana K L, Annarao Kulkarni, Srinidhi Balasubramanian, Krishnapriya P S, Pallabi Chowdhury
+**Link:** https://arxiv.org/abs/2612.24850v1
+**Summary:** The paper presents Samanvaya, a comprehensive grammatical tagset designed to standardize the tagging of Indian languages by integrating sentence-level and word-level linguistic features. It includes a detailed framework with specific categories for sentence structure, token types, morphology, and dependency relations, facilitating improved linguistic analysis across multiple languages. The key contribution is the creation of a unified tagging scheme that addresses the challenges of diverse grammatical structures in Indian languages.
 
-### 7. Kirchhoff-inspired Graph Neural Network for Building Energy Modeling
-**Authors:** Leandro Von Krannichfeldt, Vinay Sharma, Ján Drgoňa, Kristina Orehounig, Olga Fink
-**Link:** https://arxiv.org/abs/2612.22185v1
-**Summary:** The paper addresses the challenge of accurately predicting indoor temperatures in multi-zone buildings to enhance energy efficiency by capturing complex thermal interactions. The authors introduce the Kirchhoff-inspired Graph Neural Network (KGNN), which models building components as a graph while learning heat exchange behaviors from data, thus maintaining essential structural relationships. Key results indicate that KGNN achieves accurate temperature predictions without compromising physical realism, suggesting that maintaining the building's topology and interaction types can significantly improve modeling while avoiding overly restrictive assumptions.
+### 7. The Shape of Sample Complexity in Bayesian Best-Arm Identification
+**Authors:** Alessio Russo, Aldo Pacchiano
+**Link:** https://arxiv.org/abs/2612.24843v1
+**Summary:** This paper addresses the problem of efficiently identifying the best arm in a Bayesian bandit setting with fixed confidence, where the goal is to minimize the number of samples needed while maintaining a low error rate. The authors analyze how the probability density of the prior affects sample complexity and demonstrate that their proposed elimination algorithm adapts its confidence as more samples are collected, achieving specific sample complexity rates based on the shape of the prior. A key contribution is the identification of three distinct phases of sample complexity that depend on the smoothness of the prior density near the best arm's location.
 
-### 8. Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid
-**Authors:** Vanessa Frohn, Florian Hölken, André Pomp
-**Link:** https://arxiv.org/abs/2612.22184v1
-**Summary:** The paper addresses the challenge of maintaining data sovereignty in federated chatbot architectures that often rely on centralized data storage, which can conflict with organizational governance requirements. It introduces a decentralized chatbot infrastructure based on Solid, where each organizational unit retains control over its data through Solid Pods, while allowing the chatbot to retrieve resources based on user permissions. The prototype demonstrates that this approach effectively preserves data sovereignty and aligns with organizational access rights without requiring centralized data management.
+### 8. Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory
+**Authors:** Yingming Mao, Siyuan Feng
+**Link:** https://arxiv.org/abs/2612.24831v1
+**Summary:** The paper addresses the challenge of managing GPU memory for large language models (LLMs) as context length increases, which typically leads to higher memory usage. The authors propose SpillKV, a novel memory architecture that efficiently balances memory use by allowing the model to forget information while still being able to recover it later using a hierarchical caching system. Key results show that SpillKV maintains model performance while allowing for significant memory savings, demonstrating effective recoverable forgetting and enhanced long-term memory capabilities.
 
-### 9. Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication
-**Authors:** Qiuheng Zhou, Sergiy Melnyk, Donglin Wang, Hans D. Schotten
-**Link:** https://arxiv.org/abs/2612.22179v1
-**Summary:** The paper addresses the challenge of accurately predicting rapidly changing communication channels in mobile networks, which is essential for improving performance, especially in UAV communications. It evaluates a channel prediction model based on Transformers against traditional methods like GRUs and Kalman filters. The results demonstrate that the Transformer model outperforms these conventional approaches, particularly in long-term predictions, thanks to its effective handling of sequential data and reduced error accumulation.
+### 9. HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection
+**Authors:** Ryota Ozaki, Shreyas Kousik
+**Link:** https://arxiv.org/abs/2612.24829v1
+**Summary:** The paper addresses the challenge of out-of-distribution (OOD) detection in robotics, focusing on identifying states that could lead to safety hazards without relying on dangerous demonstrations. The authors propose a method that uses a vision-language model to pinpoint task-specific hazards and selectively monitor relevant variables, leading to the development of a tailored OOD detection system that minimizes unnecessary alerts. Their approach showed effectiveness in various simulated tasks by accurately detecting hazard-related deviations while reducing false alarms linked to unrelated changes in observation data.
 
-### 10. Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls
-**Authors:** Xinhua Xiao
-**Link:** https://arxiv.org/abs/2612.22175v1
-**Summary:** The paper addresses the challenge of ensuring the execution integrity of AI coding agents by measuring how effectively security controls, called "guards," can mitigate unauthorized tool calls after changes are made. The authors developed the Agent Enforcement Integrity Framework (AEIF) and an observer tool called aeif_tracer to evaluate guard functionality across multiple ecosystems. Key results include the discovery of hook-time injection vulnerabilities in numerous scripts and an improvement in security outcomes when using unmodified guards, significantly reducing unauthorized tool interactions in live testing scenarios.
+### 10. Plann3r: Predicting Planning Costs Grounded in 3D
+**Authors:** Aditya Vadali, Krish Pandya, Vansh Garg, Nishant Chandna, Dustin Craggs, Feras Dayoub, Madhava Krishna, Sourav Garg
+**Link:** https://arxiv.org/abs/2612.24826v1
+**Summary:** The paper introduces Plann3r, a method for predicting detailed planning costs for robot navigation based on 3D scene geometry, addressing limitations of traditional and learning-based approaches that either lack geometric insight or overfit to specific layouts. Plann3r predicts pixel-level geodesic distances from images to guide navigation, and is integrated into a navigation pipeline, VGGT-Nav, which significantly outperforms existing methods in planning and navigation tasks. The authors also demonstrate the practical applicability of their approach through real-world experiments.
