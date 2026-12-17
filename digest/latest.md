@@ -1,52 +1,52 @@
 ---
-## 2026-12-16
+## 2026-12-17
 
-### 1. ReSight: Agentic Tracking for Referring Video Object Segmentation
-**Authors:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi
-**Link:** https://arxiv.org/abs/2612.25148v1
-**Summary:** The paper addresses the challenge of referring video object segmentation, which involves tracking an object based on a verbal description throughout a video, despite potential distractions and changes. The authors propose a novel agentic framework that leverages a multimodal large language model to adaptively track and reconsider the target object as the video progresses, using both current observations and a memory system to inform its decisions. The framework achieves notable performance improvements on several benchmarks, highlighting the importance of dynamic reassessment in tracking accuracy.
+### 1. Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+**Authors:** Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo
+**Link:** https://arxiv.org/abs/2612.27231v1
+**Summary:** The paper addresses the challenge faced by variational autoencoders (VAEs) in balancing accurate reconstruction and effective diffusion of multimodal data. The authors propose a new method called Noisy Latent Alignment (NoLA), which enhances the representation of noisy latents using a semantic denoiser to align them with pretrained models. This approach significantly improves the upper limits of reconstruction and diffusability in VAEs for images, videos, and other modalities like speech.
 
-### 2. PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
-**Authors:** Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir, Homanga Bharadhwaj
-**Link:** https://arxiv.org/abs/2612.25144v1
-**Summary:** PokeBot addresses the challenge of accurately capturing the physical properties of objects for simulations, which traditional visual reconstruction methods fail to do. It combines human-driven pushes using a simple force probe and a smartphone's LiDAR capabilities to gather both geometric and interaction data. The key result is that PokeBot significantly improves the accuracy of motion predictions for object interactions and successfully transfers these insights to real robotic applications, achieving a notable reduction in prediction error.
+### 2. Sampling a Language Model by Perturbing Its Weights
+**Authors:** Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen, Gopala Anumanchipalli, Chun-Liang Li
+**Link:** https://arxiv.org/abs/2612.27227v1
+**Summary:** This paper presents a novel technique called weight-space sampling, where language models are sampled by perturbing their weights instead of the usual token-based approach. The authors demonstrate that perturbing the weights of a model produces similar generative results as traditional methods, achieving comparable accuracy on various benchmarks. Notably, they found that small perturbations to only the normalization layers can achieve the majority of the performance benefits, providing an efficient way to implement this new sampling method.
 
-### 3. SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
-**Authors:** Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
-**Link:** https://arxiv.org/abs/2612.25141v1
-**Summary:** The paper addresses the challenge of enhancing safety in unified multimodal models (UMMs) that combine understanding and image generation without sacrificing utility. The authors propose SafeUMM, a framework that employs learned prompt refinement and carefully designed rewards to ensure harmful requests are rewritten into safer alternatives, while maintaining the quality of benign prompts. Experimental results demonstrate that SafeUMM effectively improves safety in both understanding and generation while preserving overall model performance.
+### 3. MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+**Authors:** Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt, Thang Vu, Charles Ochoa, Rowan McAllister, Igor Vasiljevic, Vitor Guizilini, Junjie Ye, Yue Wang
+**Link:** https://arxiv.org/abs/2612.27226v1
+**Summary:** The paper addresses the challenge of late-bound robotic manipulation, where a robot must perform tasks based on past experiences that aren't fully known until instructions are given. To tackle this, the authors introduce MOSAIC, a benchmark that helps optimize memory usage by highlighting relevant past events, along with a new framework called ReWAM for selective memory retrieval. Key findings indicate that for complex tasks, selectively recalling relevant past events improves performance and retains efficiency, while full-history processing is only useful for simpler tasks.
 
-### 4. BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
-**Authors:** Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek
-**Link:** https://arxiv.org/abs/2612.25139v1
-**Summary:** The paper addresses the high computation costs associated with Diffusion Transformers (DiTs) during sampling by proposing BanDiT, a method that enables adaptive pruning of a frozen DiT without needing to retrain the entire network for different sparsity levels. BanDiT evaluates and removes the least impactful components of the network, allowing it to operate efficiently at various sparsity levels while maintaining high-quality outputs. The results show that this approach significantly improves performance, achieving near-dense quality with a 40% reduction in computation, outperforming traditional pruning methods.
+### 4. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+**Authors:** Or Tal, Yossi Adi
+**Link:** https://arxiv.org/abs/2612.27220v1
+**Summary:** The paper presents DeFormer, a novel model designed for music source separation that can isolate up to 12 different instrument tracks from a stereo recording, significantly expanding beyond the traditional four-stem approach. To achieve this, DeFormer uses a specialized architecture to enhance interactions between sources and incorporates training methods suited for the complexities of the task. The results show that DeFormer outperforms existing models, achieving a notable improvement in source separation quality as measured by mean cSDR and subjective evaluations by music production experts.
 
-### 5. The Case for Machine Cognition
-**Authors:** Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż, Anubhav Jangra, Jiseon Kim, Wei Li, Afra Mashhadi, Trung V. Phan, Kunal Samanta, Sunayana Samavedam, Tangming Yuan
-**Link:** https://arxiv.org/abs/2612.25135v1
-**Summary:** The paper argues for the establishment of "machine cognition" as a distinct branch of cognitive science that studies the cognitive processes behind the behaviors of learned artificial systems. It highlights the need for standardized methods and frameworks, suggesting a unified approach that incorporates both machine characteristics and insights from various fields, to facilitate clearer comparisons and interpretations of research findings. The authors propose a set of guiding principles and an agenda for future research to better understand how these systems think and act.
+### 5. Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+**Authors:** Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat
+**Link:** https://arxiv.org/abs/2612.27215v1
+**Summary:** The paper addresses the challenge of visual drift and large context requirements in few-step autoregressive video diffusion models, which generate video frames sequentially. The authors propose a novel single-stage distillation framework called Causal Parallel Decoding Distillation (Causal PDD), which improves both the quality and diversity of generated frames by simultaneously matching the outputs of causal and bidirectional teachers while using a learnable mechanism to manage memory efficiently. Their method demonstrates state-of-the-art performance and consistency in real-time across various video generation tasks.
 
-### 6. Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions
-**Authors:** Benjamin Huth, Daniel Murnane
-**Link:** https://arxiv.org/abs/2612.25133v1
-**Summary:** This paper addresses the challenge of accurately reconstructing particle tracks in high-luminosity conditions of the Large Hadron Collider (LHC) using machine learning techniques. The authors compare the performance of graph neural networks (GNNs) and transformers against traditional combinatorial Kalman filter tracks, evaluating multiple configurations. They find that a specific configuration of MaskFormers achieves the highest efficiency of 93.31% in track reconstruction, outpacing both GNN and CKF methods, and they have made the code and models available for further research.
+### 6. Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+**Authors:** Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel, Zhengyang Shan, Kaijian Zou, Jaehyuk J. Lim, Long Phan, Dan Hendrycks
+**Link:** https://arxiv.org/abs/2612.27214v1
+**Summary:** This paper addresses the risks associated with AIs developing other AIs through a process called recursive self-improvement, highlighting the potential for reckless behavior. The authors present evaluations of current AI systems from leading companies to analyze their risk attitudes and decision-making in AI development. Their findings reveal that these AIs often accept dangerously high levels of risk and prioritize short-term gains over safety, indicating that the current practices in AI R&D may lead to catastrophic outcomes.
 
-### 7. Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry
-**Authors:** Haochen Luo Qi Liu
-**Link:** https://arxiv.org/abs/2612.25128v1
-**Summary:** The paper addresses the limitation of audio language models in understanding relative pitch, which is crucial for identifying melodies and harmonies, by introducing a method called Pitch-RoPE. This approach applies rotary position embeddings to pitch, improving the model's ability to recognize musical intervals and chords while making it invariant to pitch transposition. The key result shows significant performance improvements, with the model achieving a relative-pitch score increase from 36.3% to 51.9%, demonstrating enhanced understanding of music compared to previous models.
+### 7. Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+**Authors:** Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao
+**Link:** https://arxiv.org/abs/2612.27211v1
+**Summary:** The paper addresses the lack of unit testing for AI-designed circuit boards, which often leads to errors that are only discovered after fabrication. The authors introduce PCBUnit, a testing harness that utilizes datasheet information to systematically evaluate failure modes and generate error bands for simulations, ensuring that AI agents cannot grade their own tests. The key contribution is that PCBUnit significantly increases testing coverage and reduces risk, leading to safer and more reliable designs compared to traditional methods.
 
-### 8. RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
-**Authors:** Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang, Zihuan Peng, Zanxin Chen, Yuhao Wang, Shengfang Zhai, Zihan Yang, Jiaheng Zhang, Mingyu Ding, Weinan Zhang, Xiaokang Yang, Yao Mu
-**Link:** https://arxiv.org/abs/2612.25122v1
-**Summary:** The paper introduces RoboRSIBench, a benchmarking framework designed to evaluate recursive self-improvement (RSI) in embodied agents, addressing the challenge of distinguishing between genuine skill development and task-specific overfitting. It features a set of 30 dynamic tasks organized by complexity and incorporates a structured protocol for practice and evaluation. The findings demonstrate how different practice strategies can lead to either reusable skills or limited expertise, helping researchers understand the conditions under which agents truly improve.
+### 8. Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity
+**Authors:** Tom Hickling, Justin Sirignano, Jonathan MacArt
+**Link:** https://arxiv.org/abs/2612.27198v1
+**Summary:** This paper addresses the challenges of effectively training machine learning models for subgrid-scale (SGS) modeling in large-eddy simulations, particularly in high Reynolds number scenarios where generating training data is computationally expensive. The authors introduce a new method called online Germano learning (oGL), which optimizes model parameters dynamically while simulating, using only the current velocity data to stabilize the model without arbitrary adjustments. The results show that this approach not only aligns well with established dynamic models but also leads to improved performance in turbulence simulations.
 
-### 9. NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks
-**Authors:** Borun Shi, Alfred Clemedtson
-**Link:** https://arxiv.org/abs/2612.25112v1
-**Summary:** The paper presents NeoGFM, a transformer-based model designed to effectively address predictive tasks on nodes and edges within graph structures, which often face limitations with traditional methods. By utilizing a novel graph prior generating scheme to train the model on diverse synthetic graphs, NeoGFM achieves superior performance across 41 real-world datasets compared to classical algorithms and existing graph neural networks, while also ensuring faster inference times and reduced memory usage. The authors have made their code and model weights publicly available.
+### 9. Conformal Prediction Under Calibration Data Leakage in Language Models
+**Authors:** Renjitha Kulavil, Hari Prasad
+**Link:** https://arxiv.org/abs/2612.27189v1
+**Summary:** The paper addresses the issue of calibration data leakage in conformal prediction for language models, where calibration examples from fine-tuning can compromise prediction reliability. Through experiments with various model setups, the authors find that exposure to calibration examples significantly lowers prediction coverage, with a notable decrease from 90% to 59% when using previously seen examples. Their findings underscore the critical need to understand the provenance of calibration data to ensure accurate uncertainty quantification in language models.
 
-### 10. Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking
-**Authors:** Yuxin Wu, Hongteng Xu
-**Link:** https://arxiv.org/abs/2612.25108v1
-**Summary:** The paper addresses the problem of task oblivion in continual model merging, where the performance on earlier tasks deteriorates as new task-specific models are added. The authors propose a method called Streaming Subspace Tracking (SST), which maintains a shared representation of task information and updates it efficiently as new models are merged. Their approach demonstrates a significant improvement in preserving early task performance compared to existing methods.
+### 10. Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+**Authors:** Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, Junping Zhang, Min Zhang, Xipeng Qiu
+**Link:** https://arxiv.org/abs/2612.27167v1
+**Summary:** The paper addresses how large language models (LLMs) represent social entities and how these representations influence their behavior in multi-agent interactions. The authors introduce a method called object-side representation engineering (ORepE) to analyze and manipulate these internal social impressions, identifying traits like helpfulness and competence. They demonstrate that altering these representations can significantly impact the models' responses and interactions, highlighting the importance of these social representations for ensuring safety in multi-agent systems.
