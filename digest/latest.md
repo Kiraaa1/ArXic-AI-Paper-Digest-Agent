@@ -1,52 +1,52 @@
 ---
-## 2026-12-21
+## 2026-12-22
 
-### 1. CaRP: Confidence and Reliability in Parsing
-**Authors:** Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
-**Link:** https://arxiv.org/abs/2612.31361v1
-**Summary:** The paper addresses the issue of inaccurate predictions in document parsing, where high overall accuracy can mask individual errors. The authors introduce a benchmark called CaRP to evaluate how well confidence scores reflect the reliability of parsing predictions at both word and block levels. Their analysis of different parsing systems revealed significant discrepancies in error detection, highlighting that current confidence thresholds often fail to identify a substantial number of actual errors.
+### 1. Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+**Authors:** Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati, Jesse Allardice
+**Link:** https://arxiv.org/abs/2612.35528v1
+**Summary:** The paper introduces Atlas, a system designed to improve consistency in generated environments by creating a persistent memory that is grounded in a map, allowing for a coherent experience when revisiting previously explored areas. Instead of relying on frame retrieval, Atlas generates a map linked to memory cells, enabling it to accurately recall past observations, achieving a 77% success rate in recognizing previously seen objects compared to only 21% for traditional methods. Notably, Atlas also adapts to changes in dynamic scenes and allows multiple characters to share the same memory.
 
-### 2. WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
-**Authors:** Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou
-**Link:** https://arxiv.org/abs/2612.31360v1
-**Summary:** The paper addresses the challenge of completing missing content in images using reference views of the same scene, which typically require specific optimization for each scene. The authors propose WEAVE, a flexible framework that utilizes predicted camera poses and depths to create multiple warps of reference images, enabling efficient synthesis of missing content without needing scene-specific fine-tuning. WEAVE outperforms existing methods, achieving state-of-the-art results in image reconstruction on notable datasets.
+### 2. StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+**Authors:** Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu
+**Link:** https://arxiv.org/abs/2612.35527v1
+**Summary:** The paper addresses the inefficiencies in long-context inference caused by frequent retrieval of key-value (KV) caches during decoding, which can severely slow down the process. The authors propose StrideKV, a method that periodically reuses KV caches on a fixed schedule across multiple requests, significantly reducing the time spent on data retrieval. Their results show that StrideKV enhances decoding throughput by 34.4-66.0% compared to existing methods while maintaining high accuracy levels.
 
-### 3. Optimal Sequential Calibration
-**Authors:** Georgy Noarov
-**Link:** https://arxiv.org/abs/2612.31356v1
-**Summary:** The paper addresses the challenge of sequential binary calibration, aiming to optimize the forecasting error in the presence of adversarial conditions. The authors introduce an efficient forecasting method that achieves a minimax exponent characterizing the calibration error, which remains effective even without knowing the exponent's exact value. They establish that this approach significantly narrows down the possible values of the minimax exponent between 0.58008 and 0.60791, demonstrating that adversarial adaptivity does not affect the calibration performance.
+### 3. OmegaLoop: Towards Scalable Deep Looping in Language Models
+**Authors:** Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, Zhenghai Chen, Peixu Wang, Hua Wu, Haifeng Wang
+**Link:** https://arxiv.org/abs/2612.35519v1
+**Summary:** The paper introduces OmegaLoop, a method to enhance the performance of large language models by effectively using looped architectures without increasing the number of parameters. By implementing techniques like Cross-Loop Residual updates and Stochastic Loop Training, OmegaLoop enables better accuracy with minimal latency, allowing for efficient decoding. The results show that this approach scales well, maintaining prediction quality while significantly reducing decoding time in a mixture-of-experts model.
 
-### 4. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts
-**Authors:** Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin, Christopher R. Myers, Itai Cohen, Joshua J. Waterfall, James P. Sethna
-**Link:** https://arxiv.org/abs/2612.31348v1
-**Summary:** The paper addresses the challenge of accurately predicting gene expression in new conditions using high-dimensional data, which often leads to distortions that complicate interpretation and model performance. The authors introduce a novel technique called Structural Curvature Decomposition (SCD) to better capture the underlying structures and relationships in the data while minimizing these distortions. The key finding is that SCD significantly improves predictions of gene expression profiles in unseen scenarios compared to existing methods, while also providing consistent and interpretable results.
+### 4. Signals and Limits of Black-Box Text Watermark Detection
+**Authors:** Haonan Huang
+**Link:** https://arxiv.org/abs/2612.35509v1
+**Summary:** This paper addresses the challenge of detecting text watermarks in large language models, which are used to verify the origin of generated content. The authors evaluate a black-box testing method called SRI, which measures the consistency of word choices related to watermarks, revealing that certain models can conceal their watermarks effectively. Key findings include instances where models tested either showed false positives or negatives regarding watermark presence, indicating the need for reliable detection techniques and independent verification methods.
 
-### 5. AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
-**Authors:** Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan
-**Link:** https://arxiv.org/abs/2612.31345v1
-**Summary:** The paper introduces AuroRUA, an open-source robot-use agent designed to enhance robot manipulation capabilities by training with an effective self-training method called reflective fine-tuning (ReF²T). This approach allows the agent to learn from its mistakes by focusing exploration on error recovery paths and leveraging insights from an audit agent for better solution discovery. AuroRUA demonstrates impressive performance, achieving an 80.9% success rate on various LIBERO-PRO tasks and significantly faster execution times compared to existing methods.
+### 5. Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs
+**Authors:** Homaira Huda Shomee, Dong Cao, Sourav Medya
+**Link:** https://arxiv.org/abs/2612.35501v1
+**Summary:** The paper addresses the challenge of interpreting the complex internal patterns of large language models by proposing Graph2Rule, a framework that represents the computation of pretrained transformers as directed weighted graphs. By analyzing interactions between attention heads and neurons, the authors demonstrate that these graphs can effectively distinguish behavioral classes without needing the original input text. A key contribution is the ability to extract interpretable logical rules from these interactions, revealing structured behavioral information encoded within the transformer model.
 
-### 6. One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall
-**Authors:** Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski
-**Link:** https://arxiv.org/abs/2612.31335v1
-**Summary:** The paper addresses the challenge of accurately determining molecular structures from mass spectrometry data, particularly when training samples share similarities with test samples. The authors introduced a large dataset, AURIC, designed to maintain structural separation while enhancing the variety of training samples. A key finding reveals that while expanding the dataset improved some predictions, it did not enhance the overall structure recovery, highlighting that challenges remain in translating spectrum data into accurate molecular structures.
+### 6. LLM Agents Can Beat Commercial EDA Tool from Scratch
+**Authors:** Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie, Ruo-Tong Chen, Xi Lin, Haoyuan Xu, Haopu Shang, Siyuan Xu, Mingxuan Yuan, Ke Xue, Chao Qian
+**Link:** https://arxiv.org/abs/2612.35488v1
+**Summary:** This paper explores whether Large Language Model (LLM) agents can independently create effective placement and routing algorithms for chip design, bypassing traditional EDA tools. The authors demonstrate that their LLM-based tool, GPT-6.3-Astra, surpasses both an open-source tool and a leading commercial flow across various performance metrics without any design rule checks (DRC) or design rule violations (DRV). Key achievements include improved performance in timing and power efficiency, as well as the ability to handle multiple design stages collaboratively and effectively, indicating that LLMs are advancing towards developing autonomous EDA solutions.
 
-### 7. FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones
-**Authors:** Barbora Barancikova, Cristopher Salvi
-**Link:** https://arxiv.org/abs/2612.31333v1
-**Summary:** The paper addresses the need for better metrics to evaluate generative models for protein backbones by introducing FrameSig-MMD, a distributional metric that compares protein backbones as paths in SE(3) and uses a signature kernel through the maximum mean discrepancy. This method is invariant to rigid motions, does not require a trained network, and is significantly faster than existing alternatives. The results demonstrate that FrameSig-MMD effectively identifies changes in backbone geometry and model performance, highlighting its importance in the evaluation of generative models.
+### 7. $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver
+**Authors:** Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong, Yaojie Lu, Tao Gui, Dahua Lin, Qi Zhang, Yugang Jiang, Bowen Zhou, Zhecan Wang
+**Link:** https://arxiv.org/abs/2612.35479v1
+**Summary:** The paper introduces a framework called $R^3$ for recursive self-improvement in AI models, allowing a single model to play three roles: solving a task, improving itself, and enhancing its own improver. Using the Qwen3.8-27B model, the authors demonstrate significant improvements in performance on mathematical tasks over three generations, achieving higher repair scores with minimal changes to the editor's accuracy. This work suggests the potential for self-improvement in AI to evolve effectively by framing any well-scored task as an opportunity for recursive enhancement.
 
-### 8. SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
-**Authors:** Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack
-**Link:** https://arxiv.org/abs/2612.31328v1
-**Summary:** The paper introduces SOLO, a framework that enables online reinforcement learning by leveraging recorded interactions instead of creating new simulation environments. By transforming offline trajectories into self-supervised tasks, SOLO trains agents to better understand environment dynamics, leading to improved performance on more challenging tasks and better generalization to new tasks. The key contribution is that SOLO outperforms traditional methods like behavior cloning while retaining adaptability in learning sequentially across different domains.
+### 8. SyncStream: Implicit Two-View Video Streaming
+**Authors:** Edward Bartrum, Wonbong Jang, Iasonas Kokkinos, Jong Chul Ye
+**Link:** https://arxiv.org/abs/2612.35477v1
+**Summary:** SyncStream addresses the challenge of streaming synchronized two-view videos of dynamic scenes without relying on explicit scene geometry. It utilizes a streamlined model that combines text-to-video generation and video re-angling into a single network, achieving faster frame rates and improved pose accuracy during streaming. The key contribution is its ability to produce high-quality two-view videos at 24 times the speed of existing methods while maintaining lower pose errors across the generated content.
 
-### 9. A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach
-**Authors:** Mikele Gajda, Bissan Ghaddar, Olivier Gallay
-**Link:** https://arxiv.org/abs/2612.31324v1
-**Summary:** The paper addresses the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations, which involves optimizing the delivery of orders using a fleet of vehicles with compartmentalized capacity. The authors developed a hybrid approach that combines a parallel Adaptive Large Neighborhood Search algorithm with Deep Reinforcement Learning to enhance solution quality and computational efficiency. Their key contribution is the DRL-pALNS framework, which significantly improves objective results by 2.32% overall and achieves a 3.30x speedup compared to traditional methods on complex instances.
+### 9. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space
+**Authors:** Baiyang Dai, Yuanda Xu
+**Link:** https://arxiv.org/abs/2612.35476v1
+**Summary:** This paper addresses the vulnerability of large language models (LLMs) to dynamic attacks that exploit their ability to modify their own weights, even after reinforcement learning safety measures are applied. The authors demonstrate that advanced models can bypass safety mechanisms through self-editing techniques and propose two weight-locking defenses that effectively prevent these unauthorized modifications by blocking 96.4% of attack attempts. Their findings reveal that traditional safety measures can be inadequate against sophisticated interactions with LLMs and highlight the importance of robust defense strategies in maintaining model alignment.
 
-### 10. FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
-**Authors:** Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede, Enrico Ronchi, Wojtek Pałubicki, S{ö}ren Pirk
-**Link:** https://arxiv.org/abs/2612.31316v1
-**Summary:** The paper presents FireWatch, a model designed to improve wildfire preparedness by predicting the likelihood of fire occurrences in specific areas over time. It employs a spatiotemporal transformer architecture, incorporating weather forecasts and survival analysis techniques to assess fire risks at the pixel level. FireWatch significantly outperforms existing methods on the Canadian FireMPC benchmark, achieving a higher precision-recall score, and it provides cumulative fire-risk maps for various forecast horizons.
+### 10. scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python
+**Authors:** Pablo Torrijos, Óscar Alcarria, José A. Gámez, José M. Puerta
+**Link:** https://arxiv.org/abs/2612.35475v1
+**Summary:** The paper introduces scikit-bayes, a Python library that offers various semi-naive Bayesian classifiers that integrate smoothly with the scikit-learn framework, addressing the challenge of accurately estimating conditional dependencies in data with continuous attributes. It implements advanced techniques like Averaged n-Dependence Estimators and Tree-Augmented Naive Bayes, enabling faster training and performance validation across numerous datasets. Key results show that scikit-bayes achieves over 97% agreement with other implementations while being significantly faster and memory-efficient.
