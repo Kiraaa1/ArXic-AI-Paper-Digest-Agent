@@ -1,52 +1,52 @@
 ---
-## 2026-12-26
+## 2026-12-27
 
-### 1. Learning to Trade Efficiently with Financial World Models
-**Authors:** Humzah Merchant, Bradford Levy, Randall Balestriero
-**Link:** https://arxiv.org/abs/2612.41421v1
-**Summary:** The paper explores whether predicting financial market outcomes can lead to better trading performance than simply learning to act in the market directly. The authors propose a two-step approach using a financial world model, LeJEPA-WM, which first predicts market conditions and then trains a lightweight trading policy to enhance portfolio returns. Their results show that this method achieves higher out-of-sample performance in terms of Sharpe ratios while using significantly less computational resources compared to traditional approaches.
+### 1. DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support
+**Authors:** Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, Linda O. Nichols, Sharon Bowland, Yunhe Feng, Xiaopeng Zhao, Wenjun Zhou
+**Link:** https://arxiv.org/abs/2612.41344v1
+**Summary:** The paper addresses the need for better support for informal caregivers of individuals with dementia, emphasizing that existing evaluations of language models often overlook essential qualities like empathy and clarity. The authors introduce DemenCare, a new evaluation framework comprising ten caregiver-centric metrics and conduct pilot studies comparing responses from language models to those from peers. Results indicate that while AI-generated responses tend to score higher overall, there are nuanced aspects of caregiver support—like empathy and responsiveness—that still need attention, highlighting the framework's potential for improving AI tools without suggesting they are ready for independent clinical use.
 
-### 2. Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent
-**Authors:** Filippo de Feo
-**Link:** https://arxiv.org/abs/2612.41420v1
-**Summary:** The paper investigates the convergence rate of stochastic gradient descent (SGD) for optimizing nonsmooth strongly convex functions, focusing on the last iterate's performance. By analyzing predetermined step sizes, the authors establish that the optimal rate of convergence, independent of the problem's dimension, is $(\log t)/t$ for both deterministic and stochastic subgradients. This result offers a significant insight into the efficiency of SGD in practical applications.
+### 2. CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
+**Authors:** Mingzhi Zhang, Weijian Luo, Tianyang Hu, Jun S. Liu
+**Link:** https://arxiv.org/abs/2612.41338v1
+**Summary:** The paper addresses the inefficiency of traditional sampling methods in continuous diffusion language models (CDLMs) for text generation, which can lead to incompatible token combinations. The authors introduce CDLM-Solver, a training-free sampler that enhances the generation process by improving the interaction between token predictions, allowing it to generate 1024-token passages in just 16 function evaluations. This approach is significantly faster than standard methods, reducing generative perplexity and receiving favorable evaluations in blind tests.
 
-### 3. Finite Groups have no Nontrivial Periodic Automorphism Towers
-**Authors:** Hazel Mak
-**Link:** https://arxiv.org/abs/2612.41408v1
-**Summary:** The paper addresses the question of whether the automorphism tower of a finite group can be periodic without being constant. The authors prove that if any level of the iterated automorphism group is isomorphic to the original group, then the first level must also be, effectively ruling out nontrivial periodic towers. Their approach includes establishing inequalities for finite $p$-groups, leading to a deeper understanding of the structure of these groups and their automorphism groups, with the findings validated through AI-assisted proofs.
+### 3. NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
+**Authors:** Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang
+**Link:** https://arxiv.org/abs/2612.41334v1
+**Summary:** NumericBridge addresses the challenge of numerical discrepancies that arise when moving large language models between GPU and NPU computing environments, which can lead to inconsistent predictions and updates. It is an open-source framework that autonomously diagnoses these issues, implements fixes, and facilitates community-driven contributions to enhance model consistency across platforms. By December 2026, the community had compiled over a thousand cases and issues, and contributed numerous validated solutions to various projects.
 
-### 4. Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
-**Authors:** Mehmet Iscan
-**Link:** https://arxiv.org/abs/2612.41406v1
-**Summary:** The paper addresses the challenge of using memory in coding agents, specifically how incorrect records can lead to task failures. It introduces a "last-place memory rule," where the agent initially attempts to solve problems without memory, only using a recorded solution if all attempts fail. The approach demonstrated a significant improvement, with the larger language model solving 0.461 more functions per failure when utilizing an effective record, while maintaining low net losses against harmful incorrect records.
+### 4. CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows
+**Authors:** Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai
+**Link:** https://arxiv.org/abs/2612.41332v1
+**Summary:** The paper addresses the challenge of evaluating multimodal large language models (LLMs) as agents in completing complex professional CAD tasks, which require visual-spatial reasoning and coordination of interdependent operations. To tackle this, the authors introduce CADFlow, a benchmark comprising 130 professional CAD assignments across various domains, evaluating agents based on functionality, engineering quality, and visual quality. The key finding is that while some models can create basic designs, they generally struggle with coherence and fulfilling the requirements of comprehensive workflows, achieving a maximum score of only 71.93 out of 100.
 
-### 5. Distance based feature selection for microRNA-cancer classification
-**Authors:** Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn, Johan de Rooij, Katharina Proksch
-**Link:** https://arxiv.org/abs/2612.41404v1
-**Summary:** This paper addresses the challenge of selecting informative microRNA (miRNA) biomarkers for cancer classification due to the vast number of miRNAs available. The authors propose a geometry-based feature selection method that focuses on the distribution of distances between miRNA expressions in case/control studies to identify small, effective subsets of miRNAs. The key contribution is demonstrating that their approach can yield concise miRNA panels (often 4-20 miRNAs), achieving competitive classification performance compared to existing methods across various cancer datasets.
+### 5. eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals
+**Authors:** Pietro Ferrazzi, Martina Calderaro, Pedro Gabriel Campana, Felice Catania, Lisa Fontana, David Frontini, Giulia Ghilardi, Tiziano Labruna, Alberto Lavelli, Giovanni Nattino, Fabiola Signorini, Manuela Speranza, Roberto Zanoli, Daniela Zatelli, Guido Bertolini, Bernardo Magnini
+**Link:** https://arxiv.org/abs/2612.41323v1
+**Summary:** The paper introduces the eCREAM-medCorpus-v1.1, a sizable dataset of 9.3 million de-identified clinical notes from emergency departments across five Italian hospitals, addressing the scarcity of large-scale clinical text data. It details the data collection, de-identification methods, and the dataset's release format. The dataset aims to facilitate advancements in clinical NLP, information extraction, and evaluation of language models, while also supporting research on generalization across different healthcare institutions.
 
-### 6. Improved Analysis of Stein Variational Gradient Descent
-**Authors:** Zijian Liu, Soumyadip Ghosh, Yingdong Lu, Tomasz Nowicki
-**Link:** https://arxiv.org/abs/2612.41400v1
-**Summary:** This paper addresses the limitations of existing convergence analyses for Stein Variational Gradient Descent (SVGD), a method used for variational inference with particle systems. The authors propose an improved theoretical framework that provides stronger convergence guarantees for both infinite and finite particle settings, allowing for a wider range of target distributions to be effectively analyzed and applied. Their work enhances the theoretical understanding of SVGD and bridges the gap between its theoretical foundations and practical use.
+### 6. Patch-Conditioned Regression Recovery from Partial Success in Coding Agents
+**Authors:** Lang Hong Nguyet Anh, Ho Viet Duc Luong
+**Link:** https://arxiv.org/abs/2612.41320v1
+**Summary:** The paper addresses the challenge faced by autonomous coding agents when they generate incomplete solutions that both fix a software issue and introduce new regressions. The authors propose a method called Patch-Conditioned Regression Recovery (PCRR) to help agents repair these regressions without undoing the initial fix. Key findings show that recovery from these partial successes is difficult, with recovery rates between 11.9% and 23.9%, and that the effectiveness of recovery strategies varies depending on the models used and the specific states of the software issue.
 
-### 7. Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
-**Authors:** Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen
-**Link:** https://arxiv.org/abs/2612.41397v1
-**Summary:** The paper addresses a new security threat in pluggable LLM agent systems where components from different sources can interact in harmful ways, despite passing individual security checks. The authors developed an automated framework called CrossCraft to systematically identify and exploit these cross-carrier vulnerabilities. Their experiments showed that attacks leveraging this method succeeded over half the time while minimally disrupting the components' original functionalities, highlighting the need for improved defenses against such interactions.
+### 7. A Progressively Compensated Linear Indexer for Sparse Attention
+**Authors:** Gramsci Li, Heng Xu, Lele Yang, Zhu Meng, Fei Su, Zhicheng Zhao
+**Link:** https://arxiv.org/abs/2612.41318v1
+**Summary:** The paper addresses the challenge of efficiently selecting the most relevant keys in sparse attention mechanisms within transformer models. It introduces the Progressively Compensated Linear Indexer (PCLI), which effectively utilizes a small number of index heads to guide the scoring process and improve accuracy. The key result shows that PCLI can significantly reduce attention output error from 0.162% to 0.035% while maintaining the same scoring budget, demonstrating the efficacy of a few selected heads in enhancing attention quality.
 
-### 8. Waterproof River: An AI Tutor for Waterproof
-**Authors:** Dick Arends, Pim Otte, Mikołaj Pujanek, Jim Portegies
-**Link:** https://arxiv.org/abs/2612.41392v1
-**Summary:** The paper presents Waterproof River, an AI tutor designed to enhance the educational software Waterproof, which helps students write proofs in controlled natural language. By offering features like syntax assistance, hint generation, and translation of free-form proofs into the required format, Waterproof River aims to improve students' understanding and proficiency in proof writing. The authors discuss the implementation of this tool and its potential evolution based on real classroom experiences.
+### 8. When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
+**Authors:** Muralidhar Kurni, Ramesh Krishnamaneni
+**Link:** https://arxiv.org/abs/2612.41317v1
+**Summary:** The paper addresses the challenge of having AI agents make decisions based on outdated information while ensuring safe operation through a system of time-bound policy leases that enforce authority commitments. By implementing budgeted policy leases, the authors maximize accurate decision-making on accepting or denying actions, achieving significant efficiency gains and preventing false authorizations. Key findings demonstrate that this approach reliably certifies decisions without errors, highlighting the distinction between certification and ongoing agent operation.
 
-### 9. CoreCalc: A Core Sequent Calculus Tool
-**Authors:** Jørgen Villadsen
-**Link:** https://arxiv.org/abs/2612.41391v1
-**Summary:** The paper introduces CoreCalc, a tool designed to teach classical propositional logic through sequent calculus within the Isabelle proof assistant framework. This formalization demonstrates the soundness and completeness of the proof system, offering students an effective introduction to propositional logic and automated reasoning. CoreCalc has been successfully used in computer science courses for several years, highlighting its practical educational value.
+### 9. Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers
+**Authors:** Hossein Sholehrasa, Xuan Xu, Shahzad Raza, Doina Caragea, Muhammad Talha Shaukat, Faiz Anwer, Majid Jaberi-Douraki
+**Link:** https://arxiv.org/abs/2612.41316v1
+**Summary:** The paper addresses the challenge of identifying reliable drug-event safety signals from the FDA's Adverse Event Reporting System (FAERS), which often produces overwhelming amounts of data. The authors developed a scalable framework that combines statistical methods and external scientific evidence to systematically evaluate potential safety signals in hematologic cancers. Their approach validated a high percentage of candidate associations and demonstrated that integrating evidence from diverse sources can enhance pharmacovigilance efforts.
 
-### 10. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
-**Authors:** Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, Lele Yang, Chunyang Li, Xikai Liu, Xiaohui Chen, Bin Wen, Tingting Gao
-**Link:** https://arxiv.org/abs/2612.41368v1
-**Summary:** The paper addresses the challenge of reliably executing long-horizon large language model (LLM) agents in complex environments by proposing RSI-Galaxy, a framework that refines the agent harness through a three-stage process: evolution, scaling, and internalization. This approach optimizes various components of the agent's operation and combines numerous open-source tasks into a cohesive structure, leading to significant performance improvements. Key results show that the framework enhances task handling on multiple benchmarks, achieving notable gains in efficiency and coverage when compared to traditional static methods.
+### 10. cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning
+**Authors:** Federico Ruggeri
+**Link:** https://arxiv.org/abs/2612.41309v1
+**Summary:** The paper introduces "cinnamon," a Python library designed to streamline the management of configuration spaces in machine learning experiments by allowing researchers to declare all possible parameter configurations upfront. This approach prevents invalid combinations from being executed by checking dependencies and conditions before any experiments run. The key contribution of cinnamon is its ability to improve reproducibility and efficiency in machine learning studies by enabling the reuse of configurations across different projects without manual redefinition.
