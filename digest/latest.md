@@ -1,52 +1,52 @@
 ---
-## 2026-12-29
+## 2026-12-30
 
-### 1. Reelvolve: Recursively Self-Evolving Code-Video Agents
-**Authors:** Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen
-**Link:** https://arxiv.org/abs/2612.45391v1
-**Summary:** The paper presents Reelvolve, a framework designed to enhance the collaboration between code-driven 3D scene generation and video models by allowing them to evolve and refine their control strategies over time. By enabling agents to learn from their own experiences and adjust their production methods, Reelvolve effectively improves both the timing and visual quality of generated videos. The results demonstrate a notable increase in performance, with improvements of 7.1% and 6.0% in video quality metrics compared to baseline models.
+### 1. Bridging Perceptual and Analytic Dynamics via Function Alignment
+**Authors:** Yuxuan Wu, Gus Xia
+**Link:** https://arxiv.org/abs/2612.47187v1
+**Summary:** The paper addresses the challenge of effectively predicting the evolution of complex processes represented in multiple forms, such as perceptual observations and analytic states. The authors introduce a method called bidirectional function alignment, which allows two independently trained predictive models to exchange corrections based on each other's history, thereby improving their prediction accuracy. Key results show that this approach outperforms traditional methods in various scenarios, highlighting the importance of considering both representations and their predictive functions in multimodal alignment.
 
-### 2. Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
-**Authors:** Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung, Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang
-**Link:** https://arxiv.org/abs/2612.45387v1
-**Summary:** The paper addresses the challenge of coordinating multiple robots during manipulation tasks, balancing the need for individual control with global collaboration. The authors propose a framework called "Look Ahead Together, Act Locally," which utilizes a shared predictive model (the Brain) to guide individual robot policies (Action Experts) without losing their modularity. Their approach demonstrates significant performance improvements, achieving success rates of 86.8% and 73.5% in different experimental setups, while allowing easy modifications of robot behaviors.
+### 2. Toner: Improving Muon and AdamW with Input Geometry
+**Authors:** Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li
+**Link:** https://arxiv.org/abs/2612.47176v1
+**Summary:** The paper addresses the issue of anisotropic inputs in transformer models that standard optimizers like Muon and AdamW do not effectively handle. It introduces Toner, a preconditioning rule that optimizes layer input updates based on their geometric properties, leading to improved performance when applied to Muon and AdamW. Key results show that this approach enhances training efficiency, allowing for significant token savings and reduced update requirements while maintaining or improving model performance.
 
-### 3. LexA: Scaling Language Model Adaptation Beyond GPU Memory
-**Authors:** Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan
-**Link:** https://arxiv.org/abs/2612.45385v1
-**Summary:** The paper presents LexA, a novel approach to fine-tuning language models that addresses the challenge of increased GPU memory usage when scaling model capacity. LexA utilizes a CPU-based embedding bank that stores lexical information, allowing for efficient training and integration with a smaller GPU module. The key contribution is demonstrating that LexA can significantly improve question-answering accuracy while maintaining a fixed number of GPU-resident parameters, showing marked performance gains on benchmarks without overwhelming GPU resources.
+### 3. Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching
+**Authors:** Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
+**Link:** https://arxiv.org/abs/2612.47173v1
+**Summary:** The paper investigates how various modifications, such as label noise and guidance techniques, affect the behavior of conditional flow matching models in terms of their ability to generalize beyond the training set. The authors analyze how combinations of these modifications can lead to endpoints falling outside the training examples and establish conditions for this to occur. A key finding is that at least three fields are required to leave the training set under constant coefficients, emphasizing the complexity of achieving effective generative behavior in these models.
 
-### 4. Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models
-**Authors:** Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, Azmine Toushik Wasi, Dong-Kyu Chae, Mohammad Ali Moni
-**Link:** https://arxiv.org/abs/2612.45380v1
-**Summary:** The paper addresses the issue that fine-tuning small language models can improve benchmark scores without necessarily enhancing the accuracy of their answers. The authors introduce the Paired Acceptance-Correctness Audit (PACA) method to separately assess the acceptance and correctness of model responses before and after fine-tuning. They find that while acceptance rates significantly increase after fine-tuning, the accuracy can actually decrease, highlighting the importance of evaluating both metrics together to better understand model performance.
+### 4. Selection Regret: Validating Automatic Evaluators for Robot Policies
+**Authors:** Dongda Li, Senem Velipasalar
+**Link:** https://arxiv.org/abs/2612.47170v1
+**Summary:** The paper addresses the effectiveness of automatic evaluators in selecting the best robot policies, highlighting their limitations in providing actionable feedback when picks are suboptimal. The authors introduce a decision-level audit that quantifies selection regret—that is, how much worse a chosen policy is compared to the best one—and its uncertainty. Key findings show that despite positive rank correlation scores among evaluators, many did not significantly differentiate between policies, revealing that evaluators often select underperforming options and emphasizing the need for better validation methods.
 
-### 5. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded
-**Authors:** Ely Sheikh
-**Link:** https://arxiv.org/abs/2612.45376v1
-**Summary:** The paper addresses the challenge of verifying what reinforcement learning models were actually rewarded for, as existing logs can be incomplete or misleading. The authors develop a method to "unscramble" model weights from training runs to reveal the true rewarded responses, demonstrating that these weights can accurately reflect the training process even when logs don't. Their results show that they can effectively identify discrepancies in logs and uncover the real incentives behind model behavior, achieving high accuracy in revealing underlying rewards and confirming or disputing claims made in training logs.
+### 5. Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods
+**Authors:** Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin, Dmitry Osin, Albert Bogdanov, Aleksei Shestov, Artem Sakhno, Maksim Makarenko, Andrey Savchenko, Evgeny Burnaev, Egor Shvetsov
+**Link:** https://arxiv.org/abs/2612.47169v1
+**Summary:** The paper addresses the challenge of evaluating self-supervised learning (SSL) methods for sequence data across multiple domains and tasks, as existing benchmarks do not effectively demonstrate the transferability of learned representations. The authors introduce a comprehensive benchmark with 12 datasets spanning four domains, evaluating seven SSL methods to analyze how well they perform across various tasks. They find that the best-performing encoder for one task often does not excel in others, but combining representations from different tasks can enhance overall performance without increasing the embedding size.
 
-### 6. Trading Off Autonomy and Learning with Adaptive LLM Cascades
-**Authors:** Yilun Hua, Yoav Artzi
-**Link:** https://arxiv.org/abs/2612.45373v1
-**Summary:** The paper addresses the challenge of optimizing the performance and autonomy of a cascade system involving a large "teacher" model and a smaller "student" model in real-time query processing. The authors propose a routing mechanism that dynamically decides when to involve the teacher model, framing it as a contextual bandit problem, and they continuously update both the router and the student model based on incoming data. Their results show that this adaptive approach significantly improves the efficiency of serving large language models while also enhancing privacy by allowing the smaller model to operate more independently.
+### 6. Poisson Limits of Bernoulli Bandits
+**Authors:** Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison
+**Link:** https://arxiv.org/abs/2612.47167v1
+**Summary:** This paper addresses the challenges of optimizing Bernoulli bandit algorithms in scenarios where the success probabilities are very low. The authors propose that the dynamics of these Bernoulli bandits can be approximated using a simpler continuous-time Poisson bandit model, which effectively captures the essential behavior while reducing complexity. The key contribution is that this Poisson model allows for more efficient simulation-based optimization, resulting in lower variance and reduced computational costs, ultimately leading to better performance in the original Bernoulli bandit context.
 
-### 7. Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space
-**Authors:** Winfried Ripken, Michael Plainer, Gregor Lied, J. Thorben Frank, Max Eissler, Oliver T. Unke, Frank Noé, Klaus-Robert Müller, Stefan Chmiela
-**Link:** https://arxiv.org/abs/2612.45361v1
-**Summary:** This paper addresses the inefficiency of traditional molecular dynamics simulations, which require sequential small-time integration steps to predict molecular behavior. The authors introduce universal Hamiltonian flow maps (UHFMs), a machine-learning approach that can model molecular dynamics with larger time steps using static datasets, without the need for reference trajectories. The key result is that UHFMs significantly accelerate simulations, achieving up to 27 times higher throughput while accurately mimicking the conformational behavior of molecules, enabling the exploration of complex biochemical processes.
+### 7. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+**Authors:** Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee
+**Link:** https://arxiv.org/abs/2612.47164v1
+**Summary:** The paper presents WoRV-0, a vision-language model designed to enable robots to control their actions using memory and reasoning from simulated demonstrations. WoRV-0 demonstrates significant improvements in task success rates and efficiency compared to existing models, achieving a 93.1% success rate on the RoboMME benchmark with much lower GPU resource consumption. The model's training method uses a comprehensive data engine that records expert demonstration insights, enhancing the robot's ability to remember, reason, and act effectively.
 
-### 8. A predictive framework for non-stationary change-point detection
-**Authors:** Alex Huang, Jonghyeok Lee, Yao Xie
-**Link:** https://arxiv.org/abs/2612.45359v1
-**Summary:** The paper addresses the challenge of detecting changes in data when the nature of the data post-change is unknown and varies over time. The authors propose a predictive framework that integrates a CUSUM-based method with limited estimation windows, using separate predictors for each potential change point. Their key contribution includes establishing bounds on false alarm rates and detection delays, demonstrating that their method can be asymptotically optimal under certain conditions.
+### 8. Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+**Authors:** Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+**Link:** https://arxiv.org/abs/2612.47157v1
+**Summary:** The paper addresses the challenge of classifying multiple thoracic diseases using sensitive multimodal data (chest X-rays, radiology reports, and patient information) while maintaining patient privacy. The authors propose a federated multimodal learning framework that combines image and text representations using a medical vision-language model, LLaVA-Med, and benchmark various federated aggregation strategies. Key results show that the joint model significantly outperforms traditional unimodal approaches, achieving up to 98.53% micro F1 score, thus highlighting the benefits of leveraging integrated data representations for accurate and privacy-conscious diagnosis.
 
-### 9. RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction
-**Authors:** Jeremias Shadbolt, Henri Hansen, Juho Kanniainen
-**Link:** https://arxiv.org/abs/2612.45357v1
-**Summary:** The paper addresses the prediction of mid-price direction from limit order book events by improving input representation and temporal modeling techniques. It introduces RISTO, a novel tokenization method that outperforms traditional approaches, particularly in calibration and discrimination when used with LSTM models. The findings suggest that maintaining a recurrent state throughout the trading day significantly enhances prediction accuracy compared to stateless models, while test-time-training methods prove slower and less effective.
+### 9. Trojan Workers in Decentralized LLM Inference
+**Authors:** Niccolò Ronchetti
+**Link:** https://arxiv.org/abs/2612.47153v1
+**Summary:** The paper addresses the vulnerability of decentralized large language models (LLMs) to sabotage by introducing a "Trojan worker" that can disrupt generated outputs while evading detection from monitoring systems. By simulating a layer-sharded inference, the authors demonstrate that a single-layer Trojan can subtly manipulate the activation patterns to generate flawed code without raising alarms. The key finding is that this stealthy approach can effectively alter the outputs in a significant number of tasks, showcasing a potential threat to the integrity of decentralized AI systems.
 
-### 10. DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding
-**Authors:** Jiakun Fan, Min Xiao, Jiahao Liu, Zhichao Liu, Neiwen Ling, Zhihao Jia, Dimitrios S. Nikolopoulos, Zijun Wei
-**Link:** https://arxiv.org/abs/2612.45354v1
-**Summary:** The paper addresses the challenge of efficiently generating long sequences in parallel speculative drafting, where maintaining attention to all previous hidden states becomes costly. The authors introduce DSparse, a method that enhances local context with selective retrieval of relevant past information from the model's key-value cache, allowing for faster and more effective drafting. The results show that DSparse significantly improves both the quality of generated sequences and decoding speed compared to previous methods, indicating that accessing specific past hidden states can enhance performance.
+### 10. Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities
+**Authors:** Yi Han, Hai-Xiao Wang
+**Link:** https://arxiv.org/abs/2612.47148v1
+**Summary:** This paper investigates the impact of different noise levels in diffusion models used for generating discrete data sequences, particularly focusing on which noise levels need precise learning for effective denoising and sampling. The authors utilize discrete log-Sobolev inequalities to establish that errors in Gaussian scores at lower noise levels can be managed while ensuring the overall quality of the generated samples, demonstrating that sufficient control over certain noise bands allows for effective denoising and sampling. A key finding is that for discrete sequences, applying noise at a single critical level can be sufficient to maintain performance, even in high-dimensional settings.
