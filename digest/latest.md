@@ -1,52 +1,52 @@
 ---
-## 2026-12-30
+## 2026-12-31
 
-### 1. Bridging Perceptual and Analytic Dynamics via Function Alignment
-**Authors:** Yuxuan Wu, Gus Xia
-**Link:** https://arxiv.org/abs/2612.47187v1
-**Summary:** The paper addresses the challenge of effectively predicting the evolution of complex processes represented in multiple forms, such as perceptual observations and analytic states. The authors introduce a method called bidirectional function alignment, which allows two independently trained predictive models to exchange corrections based on each other's history, thereby improving their prediction accuracy. Key results show that this approach outperforms traditional methods in various scenarios, highlighting the importance of considering both representations and their predictive functions in multimodal alignment.
+### 1. AnthroVLA: Towards Human-Like Whole-Body Intelligence
+**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi
+**Link:** https://arxiv.org/abs/2612.49157v1
+**Summary:** The paper presents AnthroVLA, a humanoid robot system designed to improve the smoothness and coordination of locomotion and manipulation, mimicking human-like whole-body intelligence. It uses a high-level policy to predict wrist and ankle movements based on human video data, and a tracker to generate natural motion for the rest of the body, allowing for continuous and fluid actions. The key result shows that AnthroVLA successfully completes loco-manipulation tasks with a high success rate of 82.5%, outperforming human teleoperation in terms of motion smoothness.
 
-### 2. Toner: Improving Muon and AdamW with Input Geometry
-**Authors:** Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li
-**Link:** https://arxiv.org/abs/2612.47176v1
-**Summary:** The paper addresses the issue of anisotropic inputs in transformer models that standard optimizers like Muon and AdamW do not effectively handle. It introduces Toner, a preconditioning rule that optimizes layer input updates based on their geometric properties, leading to improved performance when applied to Muon and AdamW. Key results show that this approach enhances training efficiency, allowing for significant token savings and reduced update requirements while maintaining or improving model performance.
+### 2. In-context calibration enables universal motor decoding across individuals, tasks and species
+**Authors:** Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song, Michael Häusser, Zhiguo Zhang, He Cui, Andrew F. Luo
+**Link:** https://arxiv.org/abs/2612.49156v1
+**Summary:** The paper addresses the challenge of adapting motor decoders to different individuals, tasks, and even species without the need for extensive fine-tuning. The authors introduce PANEA, a novel motor decoder that utilizes in-context estimation and population functional inversion to quickly adapt to new subjects using just a few calibration trials, achieving excellent generalization capabilities. Key results show that PANEA outperforms existing decoders in speed and accuracy, effectively predicting continuous movements across diverse scenarios, including novel macaques and human motor imagery.
 
-### 3. Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching
-**Authors:** Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
-**Link:** https://arxiv.org/abs/2612.47173v1
-**Summary:** The paper investigates how various modifications, such as label noise and guidance techniques, affect the behavior of conditional flow matching models in terms of their ability to generalize beyond the training set. The authors analyze how combinations of these modifications can lead to endpoints falling outside the training examples and establish conditions for this to occur. A key finding is that at least three fields are required to leave the training set under constant coefficients, emphasizing the complexity of achieving effective generative behavior in these models.
+### 3. Threat Protection Configuration for AI-Assisted Programming
+**Authors:** Chao Zhang, Abe Davis
+**Link:** https://arxiv.org/abs/2612.49152v1
+**Summary:** The paper addresses the issue of programmers becoming overly reliant on AI coding assistants, which can diminish their understanding and judgment in software development. The authors developed a framework called Threat Protection Configurations (TPCs) that allows stakeholders to define threat models related to knowledge retention and implementation judgment, and connect these to protective measures. The research demonstrates that stakeholders can successfully use TPCs to articulate context-specific protections, although challenges related to circumventing safeguards and privacy remain.
 
-### 4. Selection Regret: Validating Automatic Evaluators for Robot Policies
-**Authors:** Dongda Li, Senem Velipasalar
-**Link:** https://arxiv.org/abs/2612.47170v1
-**Summary:** The paper addresses the effectiveness of automatic evaluators in selecting the best robot policies, highlighting their limitations in providing actionable feedback when picks are suboptimal. The authors introduce a decision-level audit that quantifies selection regret—that is, how much worse a chosen policy is compared to the best one—and its uncertainty. Key findings show that despite positive rank correlation scores among evaluators, many did not significantly differentiate between policies, revealing that evaluators often select underperforming options and emphasizing the need for better validation methods.
+### 4. Weight-Space 3D Object Localization on Real-World NeRFs
+**Authors:** Azeez Abdikarim, Simon Matern, Olaf Hellwich
+**Link:** https://arxiv.org/abs/2612.49149v1
+**Summary:** The paper addresses the challenge of localizing 3D objects in real-world scenes using a fast and efficient method based on weight-space learning. By leveraging a triplane-based neural radiance field (Tri-MipRF), the authors developed a model that predicts 3D bounding boxes directly from the stored feature planes, achieving a mean 3D Intersection over Union (IoU) of 0.301 on test scenes with a significantly faster speed compared to traditional render-and-detect methods. This work demonstrates a tradeoff between rapid localization using feature planes and improved accuracy through rendered views.
 
-### 5. Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods
-**Authors:** Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin, Dmitry Osin, Albert Bogdanov, Aleksei Shestov, Artem Sakhno, Maksim Makarenko, Andrey Savchenko, Evgeny Burnaev, Egor Shvetsov
-**Link:** https://arxiv.org/abs/2612.47169v1
-**Summary:** The paper addresses the challenge of evaluating self-supervised learning (SSL) methods for sequence data across multiple domains and tasks, as existing benchmarks do not effectively demonstrate the transferability of learned representations. The authors introduce a comprehensive benchmark with 12 datasets spanning four domains, evaluating seven SSL methods to analyze how well they perform across various tasks. They find that the best-performing encoder for one task often does not excel in others, but combining representations from different tasks can enhance overall performance without increasing the embedding size.
+### 5. Steering and certified editing with nearest prototypes
+**Authors:** Akshay Balsubramani
+**Link:** https://arxiv.org/abs/2612.49148v1
+**Summary:** The paper addresses the challenge of editing specific facts in language models without inadvertently altering other related predictions. The authors propose a method using stored points, or prototypes, in the representation space to guide edits so that only relevant outputs are changed, while ensuring that others remain stable. Their approach demonstrates high effectiveness, with the Llama-3-8B-Instruct model favoring the new answers in 96% of rephrased questions, while maintaining most of the model's original performance.
 
-### 6. Poisson Limits of Bernoulli Bandits
-**Authors:** Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison
-**Link:** https://arxiv.org/abs/2612.47167v1
-**Summary:** This paper addresses the challenges of optimizing Bernoulli bandit algorithms in scenarios where the success probabilities are very low. The authors propose that the dynamics of these Bernoulli bandits can be approximated using a simpler continuous-time Poisson bandit model, which effectively captures the essential behavior while reducing complexity. The key contribution is that this Poisson model allows for more efficient simulation-based optimization, resulting in lower variance and reduced computational costs, ultimately leading to better performance in the original Bernoulli bandit context.
+### 6. Loocas: a skillful small looped neural network for global weather forecasting
+**Authors:** Zhanxiang Hua, Chengqian Ma
+**Link:** https://arxiv.org/abs/2612.49145v1
+**Summary:** The paper presents Loocas, a compact neural network model designed for global weather forecasting that utilizes a looped architecture to enhance depth without significantly increasing parameters. By reusing a small number of transformer and convolutional blocks across multiple passes, Loocas achieves greater accuracy and efficiency, outperforming traditional operational forecasting models in accuracy metrics like CRPS and RMSE. It stands out as a high-performance solution that generates forecasts quickly while maintaining a small parameter count.
 
-### 7. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
-**Authors:** Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee
-**Link:** https://arxiv.org/abs/2612.47164v1
-**Summary:** The paper presents WoRV-0, a vision-language model designed to enable robots to control their actions using memory and reasoning from simulated demonstrations. WoRV-0 demonstrates significant improvements in task success rates and efficiency compared to existing models, achieving a 93.1% success rate on the RoboMME benchmark with much lower GPU resource consumption. The model's training method uses a comprehensive data engine that records expert demonstration insights, enhancing the robot's ability to remember, reason, and act effectively.
+### 7. Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
+**Authors:** Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga
+**Link:** https://arxiv.org/abs/2612.49141v1
+**Summary:** This paper addresses the challenge of efficiently streaming immersive 3D scenes over 5G/B5G networks, which often struggle with high data volumes and strict real-time requirements. The authors evaluate different compression-aware delivery strategies for Gaussian-based scene representations, comparing compact model delivery to expanded sequences of reconstructed data. They find that using compact representations significantly improves transmission efficiency, reducing delays and interruptions, highlighting the need for careful consideration of compression in scene streaming setups.
 
-### 8. Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
-**Authors:** Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
-**Link:** https://arxiv.org/abs/2612.47157v1
-**Summary:** The paper addresses the challenge of classifying multiple thoracic diseases using sensitive multimodal data (chest X-rays, radiology reports, and patient information) while maintaining patient privacy. The authors propose a federated multimodal learning framework that combines image and text representations using a medical vision-language model, LLaVA-Med, and benchmark various federated aggregation strategies. Key results show that the joint model significantly outperforms traditional unimodal approaches, achieving up to 98.53% micro F1 score, thus highlighting the benefits of leveraging integrated data representations for accurate and privacy-conscious diagnosis.
+### 8. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs
+**Authors:** Renwei Deng, Yang He, Linyi Li
+**Link:** https://arxiv.org/abs/2612.49125v1
+**Summary:** FocusBranch 2 addresses the challenge of verifying the robustness of image classifiers against small pixel perturbations, which can drastically change their predictions. By re-engineering the verification process to leverage GPU acceleration and efficient algorithms, it significantly speeds up the verification compared to its predecessor, completing the task 8.2 times faster and resolving a majority of previously unresolved instances.
 
-### 9. Trojan Workers in Decentralized LLM Inference
-**Authors:** Niccolò Ronchetti
-**Link:** https://arxiv.org/abs/2612.47153v1
-**Summary:** The paper addresses the vulnerability of decentralized large language models (LLMs) to sabotage by introducing a "Trojan worker" that can disrupt generated outputs while evading detection from monitoring systems. By simulating a layer-sharded inference, the authors demonstrate that a single-layer Trojan can subtly manipulate the activation patterns to generate flawed code without raising alarms. The key finding is that this stealthy approach can effectively alter the outputs in a significant number of tasks, showcasing a potential threat to the integrity of decentralized AI systems.
+### 9. Optimizing Differentially Private Inference for Heterogeneous Data Partitions
+**Authors:** M. Amin Rahimian, Marios Papachristou, Yuxin Liu
+**Link:** https://arxiv.org/abs/2612.49124v1
+**Summary:** This paper addresses the challenge of conducting hypothesis testing and mean estimation under differential privacy for data that is partitioned across multiple centers, where pooling of data is not allowed. The authors optimize local asymptotic power by determining the ideal transformations and weights for the privatized statistics, finding that the optimal approach involves clipping observations at threshold levels unique to each center. A significant contribution is the establishment of the minimax mean-squared error rate for various estimators, highlighting how even distribution of observations across centers maximizes privacy-preserving accuracy.
 
-### 10. Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities
-**Authors:** Yi Han, Hai-Xiao Wang
-**Link:** https://arxiv.org/abs/2612.47148v1
-**Summary:** This paper investigates the impact of different noise levels in diffusion models used for generating discrete data sequences, particularly focusing on which noise levels need precise learning for effective denoising and sampling. The authors utilize discrete log-Sobolev inequalities to establish that errors in Gaussian scores at lower noise levels can be managed while ensuring the overall quality of the generated samples, demonstrating that sufficient control over certain noise bands allows for effective denoising and sampling. A key finding is that for discrete sequences, applying noise at a single critical level can be sufficient to maintain performance, even in high-dimensional settings.
+### 10. An Optimal Memory Lower Bound for Learning Parity with Noise
+**Authors:** Alexander A. Sherstov, Andrey A. Storozhenko
+**Link:** https://arxiv.org/abs/2612.49123v1
+**Summary:** The paper addresses the problem of learning an unknown binary vector from noisy linear equations, improving upon previous memory lower bounds established for this task. The authors prove that any learner must use at least \(Ω(n^2/ε^2)\) bits of memory to recover the vector with high confidence, confirming a conjecture from prior work. Additionally, they extend their findings to a broader class of problems involving arbitrary matrices, yielding optimal bounds on memory requirements for learning under noise conditions.
