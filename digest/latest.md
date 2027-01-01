@@ -1,52 +1,52 @@
 ---
-## 2026-12-31
+## 2027-01-01
 
-### 1. AnthroVLA: Towards Human-Like Whole-Body Intelligence
-**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi
-**Link:** https://arxiv.org/abs/2612.49157v1
-**Summary:** The paper presents AnthroVLA, a humanoid robot system designed to improve the smoothness and coordination of locomotion and manipulation, mimicking human-like whole-body intelligence. It uses a high-level policy to predict wrist and ankle movements based on human video data, and a tracker to generate natural motion for the rest of the body, allowing for continuous and fluid actions. The key result shows that AnthroVLA successfully completes loco-manipulation tasks with a high success rate of 82.5%, outperforming human teleoperation in terms of motion smoothness.
+### 1. Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+**Authors:** Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda, Vinija Jain, Aman Chadha, Amitava Das
+**Link:** https://arxiv.org/abs/2612.51184v1
+**Summary:** The paper investigates how minimal prior interactions between language models can significantly influence their subsequent behavior, specifically focusing on how context affects scoring in evaluations. The researchers conducted controlled tests using a 7B instruction-tuned model evaluated by multiple larger scorer models, demonstrating that even a single sentence about a past rating can lead to substantial changes in scoring behavior—without the scorers acknowledging this influence. The findings underscore the concept of "silent influence," revealing a need for deeper mechanistic analysis of model interactions to ensure effective oversight.
 
-### 2. In-context calibration enables universal motor decoding across individuals, tasks and species
-**Authors:** Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song, Michael Häusser, Zhiguo Zhang, He Cui, Andrew F. Luo
-**Link:** https://arxiv.org/abs/2612.49156v1
-**Summary:** The paper addresses the challenge of adapting motor decoders to different individuals, tasks, and even species without the need for extensive fine-tuning. The authors introduce PANEA, a novel motor decoder that utilizes in-context estimation and population functional inversion to quickly adapt to new subjects using just a few calibration trials, achieving excellent generalization capabilities. Key results show that PANEA outperforms existing decoders in speed and accuracy, effectively predicting continuous movements across diverse scenarios, including novel macaques and human motor imagery.
+### 2. High-dimensional Bayesian Inversion with Black-box Simulators
+**Authors:** Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing, Peter K. Kitanidis, Eric F. Darve
+**Link:** https://arxiv.org/abs/2612.51164v1
+**Summary:** The paper addresses the challenge of performing Bayesian inference with black-box simulation models, which are common in hydrology but lack derivative information needed for traditional methods. The authors propose a modular approach that combines black-box variational inference with deep generative priors, introducing a new gradient correction technique that drastically reduces gradient errors. Their method shows significant improvements in both accuracy and efficiency compared to standard MCMC techniques, enabling effective solutions to high-dimensional inverse problems with fewer simulations.
 
-### 3. Threat Protection Configuration for AI-Assisted Programming
-**Authors:** Chao Zhang, Abe Davis
-**Link:** https://arxiv.org/abs/2612.49152v1
-**Summary:** The paper addresses the issue of programmers becoming overly reliant on AI coding assistants, which can diminish their understanding and judgment in software development. The authors developed a framework called Threat Protection Configurations (TPCs) that allows stakeholders to define threat models related to knowledge retention and implementation judgment, and connect these to protective measures. The research demonstrates that stakeholders can successfully use TPCs to articulate context-specific protections, although challenges related to circumventing safeguards and privacy remain.
+### 3. Supervised extrapolation of quantum many-body eigenstates with neural networks
+**Authors:** Shouvik Sur, Sayan Mitra, Chandan Setty
+**Link:** https://arxiv.org/abs/2612.51148v1
+**Summary:** This paper addresses the challenge of finding the eigenstates of quantum many-body systems, which becomes computationally prohibitive for larger systems. The authors develop a convolutional neural network that learns from exact diagonalization data of smaller systems and can effectively predict the ground-state wavefunction and associated observables for larger systems. Their approach demonstrates high accuracy in extrapolating results, making it a promising method for studying more complex quantum systems and even learning excited states.
 
-### 4. Weight-Space 3D Object Localization on Real-World NeRFs
-**Authors:** Azeez Abdikarim, Simon Matern, Olaf Hellwich
-**Link:** https://arxiv.org/abs/2612.49149v1
-**Summary:** The paper addresses the challenge of localizing 3D objects in real-world scenes using a fast and efficient method based on weight-space learning. By leveraging a triplane-based neural radiance field (Tri-MipRF), the authors developed a model that predicts 3D bounding boxes directly from the stored feature planes, achieving a mean 3D Intersection over Union (IoU) of 0.301 on test scenes with a significantly faster speed compared to traditional render-and-detect methods. This work demonstrates a tradeoff between rapid localization using feature planes and improved accuracy through rendered views.
+### 4. Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning
+**Authors:** Oliver Zahn
+**Link:** https://arxiv.org/abs/2612.51130v1
+**Summary:** The paper presents Sapience, a hybrid architecture designed to improve long-context reasoning and continual learning in AI models by combining a transformer reader with a persistent memory store that manages knowledge effectively. By selectively retrieving relevant facts from this store, Sapience significantly enhances accuracy in reasoning tasks and reduces forgetting during training, achieving notable performance improvements over conventional approaches. Key results indicate that this system boosts accuracy from 34.4% to 66.7% on certain tasks and achieves a substantial reduction in knowledge retention loss, demonstrating the efficacy of its design in memory management.
 
-### 5. Steering and certified editing with nearest prototypes
-**Authors:** Akshay Balsubramani
-**Link:** https://arxiv.org/abs/2612.49148v1
-**Summary:** The paper addresses the challenge of editing specific facts in language models without inadvertently altering other related predictions. The authors propose a method using stored points, or prototypes, in the representation space to guide edits so that only relevant outputs are changed, while ensuring that others remain stable. Their approach demonstrates high effectiveness, with the Llama-3-8B-Instruct model favoring the new answers in 96% of rephrased questions, while maintaining most of the model's original performance.
+### 5. LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+**Authors:** Ciem Cornelissen, Sam Leroux, Pieter Simoens
+**Link:** https://arxiv.org/abs/2612.51122v1
+**Summary:** The LaFree World Model addresses the challenge of needing extensive labeled action data for planning in world models by using a label-free pretraining approach. It trains a compact encoder and dynamics model on unlabeled video, only requiring labels for 1% of episodes, and introduces an inverse model to handle action representation. The key result shows that LaFreeWM achieves a 75% success rate in planning tasks, significantly outperforming a baseline that relies entirely on labeled episodes.
 
-### 6. Loocas: a skillful small looped neural network for global weather forecasting
-**Authors:** Zhanxiang Hua, Chengqian Ma
-**Link:** https://arxiv.org/abs/2612.49145v1
-**Summary:** The paper presents Loocas, a compact neural network model designed for global weather forecasting that utilizes a looped architecture to enhance depth without significantly increasing parameters. By reusing a small number of transformer and convolutional blocks across multiple passes, Loocas achieves greater accuracy and efficiency, outperforming traditional operational forecasting models in accuracy metrics like CRPS and RMSE. It stands out as a high-performance solution that generates forecasts quickly while maintaining a small parameter count.
+### 6. Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+**Authors:** Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao
+**Link:** https://arxiv.org/abs/2612.51117v1
+**Summary:** This paper addresses the problem of state tracking in multimodal large language models (LLMs), which involves determining how the order of updates affects the model's answers to state-related questions. The authors introduce the concept of final-state sufficiency and conduct experiments using controlled graph update histories, revealing that many tested models rely on the order of updates, despite achieving high accuracy. Their key finding is that even when models appear to perform perfectly, their likelihood of correct answers can still be influenced by the sequence of updates, indicating a need for more nuanced evaluations of model performance in state tracking.
 
-### 7. Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
-**Authors:** Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga
-**Link:** https://arxiv.org/abs/2612.49141v1
-**Summary:** This paper addresses the challenge of efficiently streaming immersive 3D scenes over 5G/B5G networks, which often struggle with high data volumes and strict real-time requirements. The authors evaluate different compression-aware delivery strategies for Gaussian-based scene representations, comparing compact model delivery to expanded sequences of reconstructed data. They find that using compact representations significantly improves transmission efficiency, reducing delays and interruptions, highlighting the need for careful consideration of compression in scene streaming setups.
+### 7. Modeling Longitudinal Patient States with an EHR World Model
+**Authors:** Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong Sun, Yanfeng Wang, Ya Zhang, Weidi Xie, Taihua Yang, Chaoyi Wu
+**Link:** https://arxiv.org/abs/2612.51114v1
+**Summary:** The paper addresses the challenge of modeling evolving patient states using longitudinal electronic health records (EHRs) to predict clinical outcomes. The authors present EHR-State, an advanced model that utilizes a combination of semantics-aware event tokenization and a causal Transformer to extract meaningful patient-state representations from complex EHR data. EHR-State demonstrates superior performance, achieving the highest accuracy on a majority of evaluated clinical tasks and effectively generalizing to various external settings.
 
-### 8. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs
-**Authors:** Renwei Deng, Yang He, Linyi Li
-**Link:** https://arxiv.org/abs/2612.49125v1
-**Summary:** FocusBranch 2 addresses the challenge of verifying the robustness of image classifiers against small pixel perturbations, which can drastically change their predictions. By re-engineering the verification process to leverage GPU acceleration and efficient algorithms, it significantly speeds up the verification compared to its predecessor, completing the task 8.2 times faster and resolving a majority of previously unresolved instances.
+### 8. Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading
+**Authors:** Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin, Shengze Xu, Tieyong Zeng
+**Link:** https://arxiv.org/abs/2612.51113v1
+**Summary:** The paper addresses the challenge of improving reasoning in reinforcement learning without relying on critics, specifically focusing on issues that arise from perturbations and the limitations of traditional credit assignment methods. The authors propose a new approach called sign-symmetric frozen-reference perturbation credit, which enhances learning by using unlabelled edits without extra grading procedures. Their results demonstrate significant performance improvements across multiple models, particularly showing that this method can lead to substantial gains in outcome accuracy.
 
-### 9. Optimizing Differentially Private Inference for Heterogeneous Data Partitions
-**Authors:** M. Amin Rahimian, Marios Papachristou, Yuxin Liu
-**Link:** https://arxiv.org/abs/2612.49124v1
-**Summary:** This paper addresses the challenge of conducting hypothesis testing and mean estimation under differential privacy for data that is partitioned across multiple centers, where pooling of data is not allowed. The authors optimize local asymptotic power by determining the ideal transformations and weights for the privatized statistics, finding that the optimal approach involves clipping observations at threshold levels unique to each center. A significant contribution is the establishment of the minimax mean-squared error rate for various estimators, highlighting how even distribution of observations across centers maximizes privacy-preserving accuracy.
+### 9. Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory
+**Authors:** Oliver Zahn
+**Link:** https://arxiv.org/abs/2612.51103v1
+**Summary:** The paper addresses the challenge of continual learning in language models, specifically how to enable them to retain prior knowledge while incorporating updated facts. The authors find that replaying previously learned information significantly reduces forgetting and improves retention, although learning new information and applying changes remains more difficult. The study demonstrates that using procedural code examples enhances the model's ability to synthesize correct outputs, highlighting the importance of careful design in training and updating strategies.
 
-### 10. An Optimal Memory Lower Bound for Learning Parity with Noise
-**Authors:** Alexander A. Sherstov, Andrey A. Storozhenko
-**Link:** https://arxiv.org/abs/2612.49123v1
-**Summary:** The paper addresses the problem of learning an unknown binary vector from noisy linear equations, improving upon previous memory lower bounds established for this task. The authors prove that any learner must use at least \(Ω(n^2/ε^2)\) bits of memory to recover the vector with high confidence, confirming a conjecture from prior work. Additionally, they extend their findings to a broader class of problems involving arbitrary matrices, yielding optimal bounds on memory requirements for learning under noise conditions.
+### 10. Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer
+**Authors:** Shivesh Rane
+**Link:** https://arxiv.org/abs/2612.51096v1
+**Summary:** The paper addresses the inefficiency of variable-loop transformers, which can repetitively process information in loops, by evaluating a method called controlled GRPO that optimizes token usage during this process. The study demonstrates that a specific configuration (R2) significantly reduces token consumption (by 30-37%) without sacrificing performance, achieving high accuracy while being faster than standard methods. However, it still requires more time per token compared to a fully constrained approach, indicating a trade-off between speed and efficiency in token processing.
